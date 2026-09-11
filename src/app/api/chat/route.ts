@@ -72,17 +72,25 @@ export async function POST(request: Request) {
     }
     // Development: skip rate limiting and continue
   } else {
-    const ratelimit = new Ratelimit({
-      redis: Redis.fromEnv(),
-      limiter: Ratelimit.slidingWindow(20, "1 h"),
-      prefix: "bv_chat",
-    });
-    const ip =
-      request.headers.get("x-forwarded-for")?.split(",")[0].trim() ??
-      "unknown";
-    const { success } = await ratelimit.limit(ip);
-    if (!success) {
-      return Response.json({ error: "rate_limit" }, { status: 429 });
+    try {
+      const ratelimit = new Ratelimit({
+        redis: Redis.fromEnv(),
+        limiter: Ratelimit.slidingWindow(20, "1 h"),
+        prefix: "bv_chat",
+      });
+      const ip =
+        request.headers.get("x-forwarded-for")?.split(",")[0].trim() ??
+        "unknown";
+      const { success } = await ratelimit.limit(ip);
+      if (!success) {
+        return Response.json({ error: "rate_limit" }, { status: 429 });
+      }
+    } catch (err) {
+      console.error(
+        "FATAL: Upstash rate limiter unreachable — refusing to serve /api/chat unprotected:",
+        err
+      );
+      return Response.json({ error: "rate_limit_unavailable" }, { status: 503 });
     }
   }
 
