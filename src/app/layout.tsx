@@ -4,6 +4,7 @@ import {
   Hanken_Grotesk,
   JetBrains_Mono,
   Schibsted_Grotesk,
+  Source_Serif_4,
 } from "next/font/google";
 import { organizationSchema } from "@/lib/schema";
 import "./globals.css";
@@ -23,6 +24,14 @@ const hanken = Hanken_Grotesk({
 const jetbrains = JetBrains_Mono({
   subsets: ["latin"],
   variable: "--font-jetbrains",
+  display: "swap",
+});
+
+// Scoped to the /ai-audit landing page only — see the `.ai-audit-theme`
+// override in globals.css. Not applied anywhere else on the site.
+const sourceSerifAudit = Source_Serif_4({
+  subsets: ["latin"],
+  variable: "--font-serif-audit",
   display: "swap",
 });
 
@@ -55,7 +64,7 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
-      className={`${schibsted.variable} ${hanken.variable} ${jetbrains.variable}`}
+      className={`${schibsted.variable} ${hanken.variable} ${jetbrains.variable} ${sourceSerifAudit.variable}`}
     >
       <body className="font-body antialiased">
         <script

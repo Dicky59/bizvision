@@ -1,0 +1,22 @@
+import Link from "next/link";
+import type { AuditContent } from "@/app/ai-audit/content";
+
+export default function AuditFooter({
+  content,
+}: {
+  content: AuditContent["footer"];
+}) {
+  return (
+    <footer className="py-8">
+      <div className="mx-auto max-w-5xl px-6 lg:px-8 flex flex-wrap items-center justify-between gap-3 text-[13px] text-taupe">
+        <span>{content.location}</span>
+        <Link
+          href="/"
+          className="hover:text-ochre-deep transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ochre-deep rounded-sm"
+        >
+          {content.link}
+        </Link>
+      </div>
+    </footer>
+  );
+}

@@ -73,6 +73,37 @@
   }
 }
 
+/* ── /ai-audit scoped palette override ──
+   A dedicated offer/landing page, deliberately visually distinct from the rest of
+   the site. Overrides the same CSS custom properties the shared components already
+   consume (bg-ochre, text-ochre-deep, bg-surface, etc.), so Button/NumberedStepper/
+   CalloutBand/CredibilityBlock — and the global :focus-visible rule — pick up this
+   palette automatically inside the scope, with no component changes. */
+.ai-audit-theme {
+  /* Headlines only: swap the display face to a serif on this page. --font-body
+     is left alone here, so body copy stays Hanken Grotesk. Loaded via next/font
+     in layout.tsx as --font-serif-audit; no other route is affected. */
+  --font-display: var(--font-serif-audit), Georgia, "Times New Roman", serif;
+
+  --color-paper:      #F6F4EE;
+  --color-surface:    #EFEBE0; /* mockup's "paper-deep", used by reused bg-surface sections */
+  --color-ink:        #1C1E1B;
+  --color-taupe:      #4A4D47;
+  --color-bone:       #D8D3C4;
+  --color-ochre:      #2F4B3C; /* spruce — CTA fills / accent, replaces teal on this page */
+  --color-ochre-deep: #203630; /* spruce-deep — hover/pressed, focus rings */
+  --color-ochre-lite: #C0863F; /* amber — small highlights only */
+}
+
+/* CalloutBand (shared component) hardcodes bg-surface with no override prop.
+   "Who this is for" needs to sit on paper to keep this page's alternating
+   paper/surface rhythm — override just this one instance, scoped to its
+   /ai-audit wrapper. The component itself, and every other page using it,
+   is untouched. */
+.ai-audit-who-bg > section {
+  background-color: var(--color-paper);
+}
+
 /* ── Reduced motion — respect user preference globally ── */
 @media (prefers-reduced-motion: reduce) {
   *,
