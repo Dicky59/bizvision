@@ -6,6 +6,7 @@ import {
   Schibsted_Grotesk,
   Source_Serif_4,
 } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { organizationSchema } from "@/lib/schema";
 import "./globals.css";
 
@@ -78,6 +79,7 @@ export default async function RootLayout({
           Skip to main content
         </a>
         {children}
+        <Analytics />
       </body>
     </html>
   );
