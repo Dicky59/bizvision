@@ -1,6 +1,6 @@
 import AuditForm from "@/components/ai-audit/AuditForm";
 import { Button } from "@/components/ui/button";
-import type { AuditContent } from "@/app/ai-audit/content";
+import type { AuditContent } from "@/components/ai-audit/types";
 
 export default function AuditRequestSection({
   content,

@@ -8,7 +8,10 @@
     "contact": "Contact",
     "cta": "Discuss your project",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "audit": "Free audit",
+    "services": "Services",
+    "menu": "Menu"
   },
   "Footer": {
     "tagline": "Senior software development for businesses that need it done right.",
@@ -695,5 +698,138 @@
     "thinking": "Thinking…",
     "welcomeMessage": "Hi — I'm the BizVision assistant. Ask me about our services, how we work, or whether we might be a good fit for your project.",
     "errorMessage": "Something went wrong. Please try again or email info@bizvision.fi directly."
+  },
+  "AiAudit": {
+    "meta": {
+      "title": "Free AI audit | BizVision",
+      "description": "A free 20–30 minute audit that finds where your business loses time to work AI could handle — and what fixing it would take."
+    },
+    "nav": {
+      "cta": "Book your free audit"
+    },
+    "hero": {
+      "heading": "Your team is losing hours a week to work AI could handle.",
+      "intro": "We spend 20–30 minutes finding exactly where — email, leads, scheduling — then show you what to fix and what it's worth.",
+      "ctaLabel": "Book your free audit",
+      "note": "20–30 minutes. No pitch, no obligation."
+    },
+    "painPoints": {
+      "heading": "Where the time actually goes",
+      "intro": "Every business loses time somewhere different. These are the ones we see most.",
+      "rows": [
+        {
+          "title": "Email",
+          "body": "Replying to the same questions, chasing replies, digging through threads for the one detail someone needs. We build a tool that drafts replies for your review — you approve, it sends.",
+          "who": "Common in law, insurance, property management"
+        },
+        {
+          "title": "Lead follow-up",
+          "body": "A lead goes quiet for two days and it's gone. We build follow-up that happens the moment someone shows interest, without you having to remember to do it.",
+          "who": "Common in real estate, sales-driven services"
+        },
+        {
+          "title": "Scheduling & quoting",
+          "body": "Back-and-forth to find a time, or hours spent putting together a quote that's mostly the same every time. We automate the repeatable part and leave the judgment calls to you.",
+          "who": "Common in contractors, service businesses, advertising agencies"
+        },
+        {
+          "title": "Documents & intake",
+          "body": "New client paperwork, contracts, and intake forms that all ask the same questions in different formats. We build something that reads it once and gets it where it needs to go.",
+          "who": "Common in law, accounting, property management, advertising agencies"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "// How the audit works",
+      "heading": "How the audit works",
+      "steps": [
+        {
+          "number": "01",
+          "title": "We talk",
+          "body": "20–30 minutes. We ask how things actually work today — no pitching, no assumptions."
+        },
+        {
+          "number": "02",
+          "title": "You get a plan",
+          "body": "A short written summary: 1–3 concrete fixes, roughly what they'd save you, and what they'd cost to build."
+        },
+        {
+          "number": "03",
+          "title": "You decide",
+          "body": "If it's a fit, we build it. If it's not, you keep the plan either way. No pressure, no lock-in."
+        }
+      ]
+    },
+    "whoItsFor": {
+      "eyebrow": "// Who this is for",
+      "heading": "Who this is for",
+      "bullets": [
+        "Small businesses, 2–20 people",
+        "Real estate agencies & property managers",
+        "Law firms & accounting practices",
+        "Insurance agents & brokers",
+        "Advertising & communications agencies",
+        "Any team where email and client follow-up eat the week"
+      ]
+    },
+    "credibility": {
+      "eyebrow": "// Why BizVision",
+      "text": "I've spent years building software professionally — the same tools I'll use on your business are ones I use every day. I'm based in Helsinki, and happy to meet in person or over a video call — whatever's easiest for you. — Pekka Laine, BizVision"
+    },
+    "request": {
+      "heading": "Book your free audit",
+      "intro": "Takes 20–30 minutes. You'll get a short written plan afterward, no matter what you decide.",
+      "bookCta": "Book a time",
+      "formHeading": "Or send us a message",
+      "form": {
+        "nameLabel": "Name",
+        "namePlaceholder": "Your name",
+        "emailLabel": "Email",
+        "emailPlaceholder": "you@company.fi",
+        "companyLabel": "Company",
+        "companyPlaceholder": "Company name",
+        "painLabel": "What's eating the most time right now? (optional)",
+        "painPlaceholder": "e.g. we're always behind on email",
+        "submit": "Book your free audit",
+        "submitting": "Sending…",
+        "privacyNote": "Your answers are used only to prepare and follow up on your audit request. No tracking, no storage beyond this email.",
+        "requiredError": "This field is required.",
+        "emailError": "Please enter a valid email address.",
+        "rateLimitError": "Too many requests sent. Please try again later or email info@bizvision.fi directly.",
+        "genericError": "Something went wrong. Please try again or email info@bizvision.fi directly.",
+        "successHeading": "Request sent",
+        "successBody": "Thanks — we'll be in touch to schedule your free audit."
+      }
+    },
+    "faq": {
+      "heading": "A few questions",
+      "items": [
+        {
+          "question": "Will this replace my staff?",
+          "answer": "No. It removes the repetitive part of the job — replying, chasing, filing — so people can spend time on the parts that need judgment."
+        },
+        {
+          "question": "What does it cost?",
+          "answer": "The audit is free. If we find something worth fixing, you'll get a clear price before anything is built — nothing is scoped without your sign-off."
+        },
+        {
+          "question": "Is my data safe?",
+          "answer": "Yes — we'll walk through exactly what's used and where during the audit itself, before anything touches your systems."
+        }
+      ]
+    },
+    "footer": {
+      "location": "BizVision — Helsinki",
+      "link": "bizvision.fi"
+    }
+  },
+  "AuditCta": {
+    "eyebrow": "// free audit",
+    "heading": "Where does your team lose time?",
+    "body": "A free 20–30 minute audit. You get a short written plan either way.",
+    "cta": "Book your free audit"
+  },
+  "Layout": {
+    "skipToContent": "Skip to main content"
   }
 }

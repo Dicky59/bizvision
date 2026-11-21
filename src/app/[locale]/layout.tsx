@@ -2,9 +2,6 @@ import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import SiteHeader from "@/components/layout/SiteHeader";
-import SiteFooter from "@/components/layout/SiteFooter";
-import ChatWidget from "@/components/layout/ChatWidget";
 
 type Props = {
   children: React.ReactNode;
@@ -23,11 +20,6 @@ export default async function LocaleLayout({ children, params }: Props) {
   const messages = await getMessages();
 
   return (
-    <NextIntlClientProvider messages={messages}>
-      <SiteHeader />
-      <main id="main-content">{children}</main>
-      <SiteFooter />
-      <ChatWidget />
-    </NextIntlClientProvider>
+    <NextIntlClientProvider messages={messages}>{children}</NextIntlClientProvider>
   );
 }

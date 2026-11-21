@@ -8,7 +8,10 @@
     "contact": "Yhteystiedot",
     "cta": "Ota yhteyttä",
     "openMenu": "Avaa valikko",
-    "closeMenu": "Sulje valikko"
+    "closeMenu": "Sulje valikko",
+    "audit": "Ilmainen auditointi",
+    "services": "Palvelut",
+    "menu": "Valikko"
   },
   "Footer": {
     "tagline": "Senioritason ohjelmistokehitystä yrityksille, jotka haluavat pysyä askeleen edellä.",
@@ -694,5 +697,139 @@
     "thinking": "Mietitään…",
     "welcomeMessage": "Hei — olen BizVisionin avustaja. Kysy palveluistamme, työskentelytavoistamme tai siitä, sopisimmeko projektiisi.",
     "errorMessage": "Jokin meni pieleen. Yritä uudelleen tai lähetä sähköpostia suoraan osoitteeseen info@bizvision.fi."
+  },
+  "AiAudit": {
+    "meta": {
+      "title": "Ilmainen tekoälyauditointi | BizVision",
+      "description": "Ilmainen 20–30 minuutin auditointi, joka selvittää mihin yrityksesi hukkaa aikaa työhön, jonka tekoäly voisi hoitaa — ja mitä sen korjaaminen vaatisi."
+    },
+    "nav": {
+      "cta": "Varaa ilmainen auditointi"
+    },
+    "hero": {
+      "heading": "Tiimisi käyttää joka viikko tunteja työhön, jonka tekoäly voisi hoitaa.",
+      "intro": "Käytämme 20–30 minuuttia prosessienne läpikäyntiin. Kerromme tarkalleen, missä kohdassa hukkaat aikaa ja miten se korjataan automaatiolla.",
+      "ctaLabel": "Varaa ilmainen auditointi",
+      "note": "20–30 minuuttia. Ei myyntipuheita, ei sitoumuksia."
+    },
+    "painPoints": {
+      "eyebrow": "// Mihin aika kuluu",
+      "heading": "Mihin aika oikeasti kuluu",
+      "intro": "Jokainen yritys hukkaa aikaa eri kohdissa. Usein ongelma ei ole suuri — se on vain toistuva.",
+      "rows": [
+        {
+          "title": "Sähköposti",
+          "body": "Samojen kysymysten toistuva vastaaminen, vastausten perään kysely, oikean tiedon etsiminen viestiketjuista. Rakennamme työkalun, joka laatii vastausluonnokset tarkistettavaksi — sinä hyväksyt, se lähettää.",
+          "who": "Yleistä lakiasiaintoimistoissa, vakuutusalalla, kiinteistönhallinnassa"
+        },
+        {
+          "title": "Liidien seuranta",
+          "body": "Liidi hiljenee kahdeksi päiväksi ja se on menetetty. Rakennamme seurannan, joka käynnistyy heti kun joku osoittaa kiinnostusta — sinun ei tarvitse muistaa tehdä sitä.",
+          "who": "Yleistä kiinteistönvälityksessä, myyntivetoisissa palveluissa"
+        },
+        {
+          "title": "Ajanvaraus ja tarjoukset",
+          "body": "Edestakaista viestittelyä sopivan ajan löytämiseksi, tai tunteja tarjouksen kasaamiseen, joka on lähes aina samanlainen. Automatisoimme toistuvan osan ja jätämme harkintaa vaativat päätökset sinulle.",
+          "who": "Yleistä urakoitsijoilla, palveluyrityksissä, mainostoimistoissa ja viestintätoimistoissa"
+        },
+        {
+          "title": "Asiakirjat ja asiakastiedot",
+          "body": "Uuden asiakkaan paperityöt, sopimukset ja lomakkeet, jotka kysyvät samat asiat eri muodoissa. Rakennamme ratkaisun, joka lukee tiedot kerran ja vie ne oikeaan paikkaan.",
+          "who": "Yleistä lakiasiaintoimistoissa, tilitoimistoissa, kiinteistönhallinnassa, mainostoimistoissa ja viestintätoimistoissa"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "// Näin auditointi etenee",
+      "heading": "Näin auditointi etenee",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Keskustelemme",
+          "body": "20–30 minuuttia. Kysymme miten asiat oikeasti hoituvat tänään — ei myyntipuhetta, ei oletuksia."
+        },
+        {
+          "number": "02",
+          "title": "Saat suunnitelman",
+          "body": "Lyhyt kirjallinen yhteenveto: 1–3 konkreettista korjausta, arvio säästöstä ja rakentamisen hinnasta."
+        },
+        {
+          "number": "03",
+          "title": "Sinä päätät",
+          "body": "Jos sopii, rakennamme sen. Jos ei, suunnitelma jää sinulle joka tapauksessa. Ei painostusta, ei sitoumuksia."
+        }
+      ]
+    },
+    "whoItsFor": {
+      "eyebrow": "// Kenelle tämä on",
+      "heading": "Kenelle tämä on",
+      "bullets": [
+        "Pienet yritykset, 2–20 henkilöä",
+        "Kiinteistönvälitysyritykset ja -hallinta",
+        "Lakiasiaintoimistot ja tilitoimistot",
+        "Vakuutusedustajat ja -välittäjät",
+        "Mainostoimistot ja viestintätoimistot",
+        "Mikä tahansa tiimi, jossa sähköposti ja asiakasseuranta vievät viikon"
+      ]
+    },
+    "credibility": {
+      "eyebrow": "// Miksi BizVision",
+      "text": "Olen rakentanut ohjelmistoja ammattimaisesti jo vuosia — samat työkalut, joita käytän yrityksesi kanssa, ovat niitä, joita käytän joka päivä. Asun Helsingissä, ja tapaan mielelläni kasvotusten tai videopuhelun välityksellä — sen mukaan, mikä sinulle sopii parhaiten. — Pekka Laine, BizVision"
+    },
+    "request": {
+      "heading": "Varaa ilmainen auditointi",
+      "intro": "Kestää 20–30 minuuttia. Saat lyhyen kirjallisen suunnitelman jälkikäteen, päätit sitten mitä tahansa.",
+      "bookCta": "Varaa aika",
+      "formHeading": "Tai lähetä meille viesti",
+      "form": {
+        "nameLabel": "Nimi",
+        "namePlaceholder": "Nimesi",
+        "emailLabel": "Sähköposti",
+        "emailPlaceholder": "sina@yritys.fi",
+        "companyLabel": "Yritys",
+        "companyPlaceholder": "Yrityksen nimi",
+        "painLabel": "Mikä vie eniten aikaa juuri nyt? (valinnainen)",
+        "painPlaceholder": "esim. olemme aina jäljessä sähköposteissa",
+        "submit": "Varaa ilmainen auditointi",
+        "submitting": "Lähetetään…",
+        "privacyNote": "Vastauksiasi käytetään vain auditoinnin valmisteluun ja siihen liittyvään yhteydenpitoon. Ei seurantaa, ei tallennusta tämän sähköpostin lisäksi.",
+        "requiredError": "Tämä kenttä on pakollinen.",
+        "emailError": "Tarkista sähköpostiosoite.",
+        "rateLimitError": "Liikaa lähetyksiä. Yritä hetken kuluttua uudelleen tai lähetä sähköpostia suoraan osoitteeseen info@bizvision.fi.",
+        "genericError": "Jotain meni pieleen. Yritä uudelleen tai lähetä sähköpostia suoraan osoitteeseen info@bizvision.fi.",
+        "successHeading": "Pyyntö lähetetty",
+        "successBody": "Kiitos — olemme yhteydessä ja sovimme ilmaisen auditoinnin ajankohdan."
+      }
+    },
+    "faq": {
+      "heading": "Muutama kysymys",
+      "items": [
+        {
+          "question": "Korvaako tämä henkilökuntani?",
+          "answer": "Ei. Se poistaa työn toistuvan osan — vastailun, perään kyselyn, arkistoinnin — jotta ihmiset voivat keskittyä osaamista vaativiin asioihin."
+        },
+        {
+          "question": "Mitä tämä maksaa?",
+          "answer": "Auditointi on ilmainen. Jos löydämme jotain korjattavaa, saat selkeän hinnan ennen kuin mitään rakennetaan — mitään ei toteuteta ilman hyväksyntääsi."
+        },
+        {
+          "question": "Onko tietoni turvassa?",
+          "answer": "Kyllä — käymme tarkalleen läpi mitä käytetään ja missä jo auditoinnin aikana, ennen kuin mikään koskettaa järjestelmiäsi."
+        }
+      ]
+    },
+    "footer": {
+      "location": "BizVision — Helsinki",
+      "link": "bizvision.fi"
+    }
+  },
+  "AuditCta": {
+    "eyebrow": "// ilmainen auditointi",
+    "heading": "Missä tiimisi hukkaa aikaa?",
+    "body": "20–30 minuutin ilmainen auditointi. Saat lyhyen kirjallisen suunnitelman, vaikka et jatkaisi kanssamme.",
+    "cta": "Varaa ilmainen auditointi"
+  },
+  "Layout": {
+    "skipToContent": "Siirry pääsisältöön"
   }
 }

@@ -1,4 +1,4 @@
-import type { AuditContent } from "@/app/ai-audit/content";
+import type { AuditContent } from "@/components/ai-audit/types";
 
 export default function PainPointList({
   content,

@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useState } from "react";
-import type { AuditFormContent } from "@/app/ai-audit/content";
+import type { AuditFormContent } from "@/components/ai-audit/types";
 
 type FormState = "idle" | "submitting" | "success" | "error";
 

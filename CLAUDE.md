@@ -42,9 +42,12 @@ scaffold locale-aware routing from Phase 0 — do NOT build flat routes.
 
 - Use `next-intl` (or App Router native i18n) with a `[locale]` segment from
   the start. Only the `en` dictionary exists at launch; `fi` is added later.
-- Use "as-needed" locale prefixing so the default locale has clean URLs:
-  `bizvision.fi/about` serves English, and Finnish later lives at
-  `bizvision.fi/fi/about`. No `/en` prefix on the default.
+- **Current state:** both `fi` and `en` ship. Default locale is **fi** with
+  "as-needed" prefixing: `bizvision.fi/about` is Finnish, English lives at
+  `bizvision.fi/en/about`. `localeDetection` is off (Finnish-first audience that
+  often browses in English). Old `/fi/*` URLs 301 to the unprefixed URL
+  (`next.config.ts`). Per-page canonical/hreflang come from `src/lib/seo.ts`.
+- Original launch plan (superseded): English default, Finnish at `/fi/...`.
 - Keep all UI copy in dictionary files (not hardcoded in components) so adding
   Finnish means adding a `fi.json` + page copy, nothing structural.
 

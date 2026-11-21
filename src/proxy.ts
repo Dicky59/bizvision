@@ -5,5 +5,5 @@ export default createMiddleware(routing);
 
 export const config = {
   matcher:
-    "/((?!api|trpc|_next|_vercel|opengraph-image|apple-icon|ai-audit(?:/.*)?|.*\\..*).*)",
+    "/((?!api|trpc|_next|_vercel|opengraph-image|apple-icon|.*\\..*).*)",
 };

@@ -1,5 +1,5 @@
-import Link from "next/link";
-import type { AuditContent } from "@/app/ai-audit/content";
+import { Link } from "@/i18n/navigation";
+import type { AuditContent } from "@/components/ai-audit/types";
 
 export default function AuditFooter({
   content,

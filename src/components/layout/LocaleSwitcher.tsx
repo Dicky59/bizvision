@@ -4,7 +4,7 @@ import { useLocale } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 
-export default function LocaleSwitcher() {
+export default function LocaleSwitcher({ onSelect }: { onSelect?: () => void }) {
   const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
@@ -20,7 +20,10 @@ export default function LocaleSwitcher() {
           {i > 0 && <span className="text-taupe/50" aria-hidden="true">/</span>}
           <button
             type="button"
-            onClick={() => router.replace(pathname, { locale: loc })}
+            onClick={() => {
+              onSelect?.();
+              router.replace(pathname, { locale: loc });
+            }}
             aria-current={locale === loc ? "true" : undefined}
             className={
               locale === loc

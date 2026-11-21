@@ -6,27 +6,22 @@ import AuditRequestSection from "@/components/ai-audit/AuditRequestSection";
 import AuditFaq from "@/components/ai-audit/AuditFaq";
 import AuditFooter from "@/components/ai-audit/AuditFooter";
 import CalEmbedScript from "@/components/ai-audit/CalEmbedScript";
-import HtmlLangSetter from "@/components/ai-audit/HtmlLangSetter";
 import NumberedStepper from "@/components/shared/NumberedStepper";
 import CalloutBand from "@/components/shared/CalloutBand";
-import type { AuditContent } from "@/app/ai-audit/content";
+import type { AuditContent } from "@/components/ai-audit/types";
 
-/**
- * The full /ai-audit section tree. Both routes (/ai-audit → Finnish,
- * /ai-audit/en → English) render this, passing the matching content object.
- */
+/** The full /ai-audit section tree, rendered for the active locale. */
 export default function AuditPageShell({
   content,
-  lang,
+  locale,
 }: {
   content: AuditContent;
-  lang: "fi" | "en";
+  locale: "fi" | "en";
 }) {
   return (
     <div className="ai-audit-theme bg-paper text-ink">
-      <HtmlLangSetter lang={lang} />
       <CalEmbedScript />
-      <AuditNav content={content.nav} />
+      <AuditNav content={content.nav} locale={locale} />
       <AuditHero content={content.hero} />
       <PainPointList content={content.painPoints} />
       <NumberedStepper

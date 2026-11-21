@@ -1,5 +1,5 @@
 import CredibilityBlock from "@/components/shared/CredibilityBlock";
-import type { AuditContent } from "@/app/ai-audit/content";
+import type { AuditContent } from "@/components/ai-audit/types";
 
 export default function AuditCredibility({
   content,

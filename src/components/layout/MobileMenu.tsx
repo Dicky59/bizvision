@@ -1,105 +1,117 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import { cn } from "@/lib/utils";
+import { Link } from "@/i18n/navigation";
 import HashLink from "@/components/shared/HashLink";
+import {
+  Sheet,
+  SheetClose,
+  SheetContent,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 import LocaleSwitcher from "./LocaleSwitcher";
 
-interface NavItem {
+interface NavLink {
   href: string;
   label: string;
 }
 
 interface MobileMenuProps {
-  items: NavItem[];
-  ctaLabel: string;
+  servicesLabel: string;
+  services: NavLink[];
+  links: NavLink[];
+  audit: NavLink;
+  title: string;
   openLabel: string;
   closeLabel: string;
 }
 
+const rowClass =
+  "block rounded-sm px-2 py-3 text-base font-medium text-ink transition-colors hover:text-ochre-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ochre-deep";
+
+/** Mobile/tablet (<1024px) menu: Radix Dialog sheet sliding in from the right. */
 export default function MobileMenu({
-  items,
-  ctaLabel,
+  servicesLabel,
+  services,
+  links,
+  audit,
+  title,
   openLabel,
   closeLabel,
 }: MobileMenuProps) {
   const [open, setOpen] = useState(false);
-  const menuRef = useRef<HTMLDivElement>(null);
-  const buttonRef = useRef<HTMLButtonElement>(null);
-
-  useEffect(() => {
-    if (!open) return;
-    const handleKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setOpen(false);
-        buttonRef.current?.focus();
-      }
-    };
-    document.addEventListener("keydown", handleKey);
-    return () => document.removeEventListener("keydown", handleKey);
-  }, [open]);
-
-  useEffect(() => {
-    document.body.style.overflow = open ? "hidden" : "";
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [open]);
+  const close = () => setOpen(false);
 
   return (
-    <div className="lg:hidden">
-      <button
-        ref={buttonRef}
-        aria-expanded={open}
-        aria-controls="mobile-menu"
-        aria-label={open ? closeLabel : openLabel}
-        onClick={() => setOpen((v) => !v)}
-        className="flex items-center justify-center w-10 h-10 rounded text-ink transition-colors hover:bg-bone"
-      >
-        {open ? <X size={20} /> : <Menu size={20} />}
-      </button>
-
-      <div
-        id="mobile-menu"
-        ref={menuRef}
-        aria-hidden={!open}
-        className={cn(
-          "fixed inset-0 top-[65px] z-40 bg-paper border-t border-bone transition-all duration-200",
-          open
-            ? "opacity-100 pointer-events-auto"
-            : "opacity-0 pointer-events-none"
-        )}
-      >
-        <nav
-          aria-label="Mobile navigation"
-          className="flex flex-col p-6 gap-1"
+    <Sheet open={open} onOpenChange={setOpen}>
+      <SheetTrigger asChild>
+        <button
+          type="button"
+          aria-label={openLabel}
+          className="flex h-10 w-10 items-center justify-center rounded text-ink transition-colors hover:bg-bone focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ochre-deep lg:hidden"
         >
-          {items.map((item) => (
-            <HashLink
-              key={item.href}
-              href={item.href}
-              onClick={() => setOpen(false)}
-              className="py-3 px-2 text-base font-medium text-ink border-b border-bone last:border-0 hover:text-ochre-deep transition-colors"
-            >
-              {item.label}
-            </HashLink>
-          ))}
-          <div className="pt-6 flex items-center justify-between gap-4">
-            <LocaleSwitcher />
-          </div>
+          <Menu size={20} aria-hidden="true" />
+        </button>
+      </SheetTrigger>
 
-          <div className="pt-4">
-            <HashLink
-              href="/about#contact"
-              onClick={() => setOpen(false)}
-              className="inline-flex items-center justify-center w-full h-12 px-6 rounded bg-ochre text-hero-text font-medium text-base transition-colors hover:bg-ochre-deep"
+      <SheetContent aria-describedby={undefined}>
+        <div className="flex h-[65px] shrink-0 items-center justify-between border-b border-bone px-6">
+          <SheetTitle className="sr-only">{title}</SheetTitle>
+          <span
+            aria-hidden="true"
+            className="font-display text-xl font-bold tracking-tight text-ink"
+          >
+            Biz<span className="text-ochre-deep">Vision</span>
+          </span>
+          <SheetClose asChild>
+            <button
+              type="button"
+              aria-label={closeLabel}
+              className="flex h-10 w-10 items-center justify-center rounded text-ink transition-colors hover:bg-bone focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ochre-deep"
             >
-              {ctaLabel}
-            </HashLink>
+              <X size={20} aria-hidden="true" />
+            </button>
+          </SheetClose>
+        </div>
+
+        <nav aria-label={title} className="flex flex-1 flex-col px-6 pt-6">
+          <p className="mb-1 px-2 font-mono text-[11px] uppercase tracking-[0.12em] text-ochre-deep">
+            {servicesLabel}
+          </p>
+          <ul className="m-0 mb-4 list-none border-b border-bone p-0 pb-4">
+            {services.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} onClick={close} className={rowClass}>
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <ul className="m-0 list-none p-0">
+            {links.map((item) => (
+              <li key={item.href}>
+                <HashLink href={item.href} onClick={close} className={rowClass}>
+                  {item.label}
+                </HashLink>
+              </li>
+            ))}
+          </ul>
+
+          <Link
+            href={audit.href}
+            onClick={close}
+            className="mt-6 inline-flex h-12 w-full items-center justify-center rounded bg-ochre px-6 text-base font-medium text-hero-text transition-colors hover:bg-ochre-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ochre-deep"
+          >
+            {audit.label}
+          </Link>
+
+          <div className="mt-auto border-t border-bone py-6">
+            <LocaleSwitcher onSelect={close} />
           </div>
         </nav>
-      </div>
-    </div>
+      </SheetContent>
+    </Sheet>
   );
 }

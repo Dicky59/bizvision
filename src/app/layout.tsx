@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getLocale } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import {
   Hanken_Grotesk,
   JetBrains_Mono,
@@ -43,8 +43,8 @@ export const metadata: Metadata = {
     "AI and automation systems for your business processes, plus web, mobile, and UI/UX development — for businesses and public sector organisations.",
   openGraph: {
     siteName: "BizVision",
-    locale: "en_GB",
-    alternateLocale: "fi_FI",
+    locale: "fi_FI",
+    alternateLocale: "en_GB",
     type: "website",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "BizVision" }],
   },
@@ -62,6 +62,7 @@ export default async function RootLayout({
   children: React.ReactNode;
 }) {
   const locale = await getLocale();
+  const t = await getTranslations("Layout");
   return (
     <html
       lang={locale}
@@ -76,7 +77,7 @@ export default async function RootLayout({
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-100 focus:rounded focus:bg-ochre-deep focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-paper"
         >
-          Skip to main content
+          {t("skipToContent")}
         </a>
         {children}
         <Analytics />

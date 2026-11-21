@@ -114,3 +114,37 @@
     animation-iteration-count: 1 !important;
   }
 }
+
+/* ── Sheet (mobile menu): slide in from the right + dimmed backdrop ──
+   Radix Presence keeps the node mounted until the exit animation ends.
+   Only defined when motion is allowed; with reduced motion it just appears. */
+@media (prefers-reduced-motion: no-preference) {
+  .sheet-content[data-state="open"] {
+    animation: sheet-in 260ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .sheet-content[data-state="closed"] {
+    animation: sheet-out 200ms ease-in;
+  }
+  .sheet-overlay[data-state="open"] {
+    animation: sheet-fade-in 260ms ease-out;
+  }
+  .sheet-overlay[data-state="closed"] {
+    animation: sheet-fade-out 200ms ease-in;
+  }
+}
+@keyframes sheet-in {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+@keyframes sheet-out {
+  from { transform: translateX(0); }
+  to { transform: translateX(100%); }
+}
+@keyframes sheet-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes sheet-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
