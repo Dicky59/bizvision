@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { localizedMeta } from "@/lib/seo";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import HeroSection from "@/components/about/HeroSection";
 import BackgroundSection from "@/components/about/BackgroundSection";
 import PhilosophySection from "@/components/about/PhilosophySection";
@@ -23,7 +23,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return localizedMeta(locale, PATH, { title, description });
 }
 
-export default function AboutPage() {
+export default async function AboutPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
   return (
     <>
       <HeroSection />

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { localizedMeta } from "@/lib/seo";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import HeroSection from "@/components/ai-automation/HeroSection";
 import AgentsExplainerSection from "@/components/ai-automation/AgentsExplainerSection";
 import BusinessValueSection from "@/components/ai-automation/BusinessValueSection";
@@ -24,7 +24,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return localizedMeta(locale, PATH, { title, description });
 }
 
-export default function AiAutomationPage() {
+export default async function AiAutomationPage({ params }: Props) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
   return (
     <>
       <HeroSection />
