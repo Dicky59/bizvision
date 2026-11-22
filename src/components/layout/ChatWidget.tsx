@@ -193,7 +193,9 @@ export default function ChatWidget() {
   };
 
   return (
-    <div className="fixed bottom-6 right-6 z-[60] flex flex-col items-end gap-3">
+    // pointer-events-none: the closed panel keeps its layout box, which would
+    // otherwise swallow clicks on page content (e.g. footer links) beneath it.
+    <div className="pointer-events-none fixed bottom-6 right-6 z-[60] flex flex-col items-end gap-3">
       {/* Chat panel */}
       <div
         id="chat-panel"
@@ -316,7 +318,7 @@ export default function ChatWidget() {
         aria-expanded={open}
         aria-controls="chat-panel"
         className={cn(
-          "h-12 w-12 rounded-full bg-hero-bg text-ochre-lite flex items-center justify-center shadow-lg transition-all duration-200 hover:bg-ink hover:shadow-xl hover:scale-105 motion-reduce:transition-none motion-reduce:hover:scale-100",
+          "pointer-events-auto h-12 w-12 rounded-full bg-hero-bg text-ochre-lite flex items-center justify-center shadow-lg transition-all duration-200 hover:bg-ink hover:shadow-xl hover:scale-105 motion-reduce:transition-none motion-reduce:hover:scale-100",
           !open && "sm:w-auto sm:gap-2 sm:px-4"
         )}
       >
