@@ -26,6 +26,7 @@
     "addressLine2": "00150 Helsinki, Finland",
     "phone": "+358 40 77 99 859",
     "gdpr": "GDPR-aware",
+    "privacy": "Privacy notice",
     "copyright": "© {year} BizVision"
   },
   "HomePage": {
@@ -653,7 +654,7 @@
       "errorMessageTooLong": "Message must be under 5,000 characters.",
       "errorRateLimit": "Too many messages sent. Please try again later or email info@bizvision.fi directly.",
       "errorGeneric": "Something went wrong. Please try again or email info@bizvision.fi directly.",
-      "gdpr": "Your message is used only to respond to your enquiry. No tracking, no storage beyond the email."
+      "gdpr": "Your message is used only to respond to your enquiry. No tracking, no storage beyond the email. <link>Privacy notice</link>"
     },
     "process": {
       "eyebrow": "// How we work",
@@ -792,7 +793,7 @@
         "painPlaceholder": "e.g. we're always behind on email",
         "submit": "Book your free audit",
         "submitting": "Sending…",
-        "privacyNote": "Your answers are used only to prepare and follow up on your audit request. No tracking, no storage beyond this email.",
+        "privacyNote": "Your answers are used only to prepare the audit and related contact. Read more in our <link>privacy notice</link>.",
         "requiredError": "This field is required.",
         "emailError": "Please enter a valid email address.",
         "rateLimitError": "Too many requests sent. Please try again later or email info@bizvision.fi directly.",

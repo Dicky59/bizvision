@@ -1,7 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { privacyPath } from "@/lib/seo";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -18,6 +20,7 @@ const MAX_MESSAGE = 5_000;
 
 export default function ContactForm() {
   const t = useTranslations("About.contactForm");
+  const locale = useLocale();
 
   const [values, setValues] = useState({ name: "", email: "", message: "", website: "" });
   const [errors, setErrors] = useState<FieldErrors>({});
@@ -236,7 +239,18 @@ export default function ContactForm() {
           {formState === "submitting" ? t("sending") : t("submit")}
         </Button>
 
-        <p className="mt-3 text-xs text-taupe">{t("gdpr")}</p>
+        <p className="mt-3 text-xs text-taupe">
+          {t.rich("gdpr", {
+            link: (chunks) => (
+              <Link
+                href={privacyPath(locale)}
+                className="underline underline-offset-2 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ochre-deep rounded-sm"
+              >
+                {chunks}
+              </Link>
+            ),
+          })}
+        </p>
       </div>
     </form>
   );

@@ -3,6 +3,9 @@
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useState } from "react";
+import { useLocale } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { privacyPath } from "@/lib/seo";
 import type { AuditFormContent } from "@/components/ai-audit/types";
 
 type FormState = "idle" | "submitting" | "success" | "error";
@@ -44,7 +47,27 @@ function buildPayload(values: {
   };
 }
 
+// privacyNote carries a <link>…</link> span that becomes the privacy-notice link.
+function renderPrivacyNote(note: string, href: string) {
+  const match = note.match(/^([\s\S]*)<link>([\s\S]*)<\/link>([\s\S]*)$/);
+  if (!match) return note;
+  const [, before, label, after] = match;
+  return (
+    <>
+      {before}
+      <Link
+        href={href}
+        className="underline underline-offset-2 hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ochre-deep rounded-sm"
+      >
+        {label}
+      </Link>
+      {after}
+    </>
+  );
+}
+
 export default function AuditForm({ content }: { content: AuditFormContent }) {
+  const locale = useLocale();
   const [values, setValues] = useState({
     name: "",
     email: "",
@@ -268,7 +291,7 @@ export default function AuditForm({ content }: { content: AuditFormContent }) {
           {formState === "submitting" ? content.submitting : content.submit}
         </Button>
 
-        <p className="mt-3 text-xs text-taupe">{content.privacyNote}</p>
+        <p className="mt-3 text-xs text-taupe">{renderPrivacyNote(content.privacyNote, privacyPath(locale))}</p>
       </div>
     </form>
   );

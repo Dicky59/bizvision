@@ -1,5 +1,6 @@
 import { Link } from "@/i18n/navigation";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
+import { privacyPath } from "@/lib/seo";
 
 const navItems = [
   { key: "digitalDev", href: "/digital-development" },
@@ -11,6 +12,7 @@ const navItems = [
 
 export default async function SiteFooter() {
   const t = await getTranslations("Footer");
+  const locale = await getLocale();
   const year = new Date().getFullYear();
 
   return (
@@ -56,6 +58,12 @@ export default async function SiteFooter() {
               {t("phone")}
             </a>
             <p className="text-sm text-taupe mt-3">{t("gdpr")}</p>
+            <Link
+              href={privacyPath(locale)}
+              className="text-sm text-taupe hover:text-ink transition-colors block mt-3"
+            >
+              {t("privacy")}
+            </Link>
           </div>
         </div>
 

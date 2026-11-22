@@ -26,6 +26,7 @@
     "addressLine2": "00150 Helsinki",
     "phone": "+358 40 77 99 859",
     "gdpr": "GDPR-mukainen",
+    "privacy": "Tietosuojaseloste",
     "copyright": "© {year} BizVision"
   },
   "HomePage": {
@@ -652,7 +653,7 @@
       "errorMessageTooLong": "Viestin tulee olla alle 5 000 merkkiä.",
       "errorRateLimit": "Liian monta viestiä lähetetty. Yritä myöhemmin uudelleen tai lähetä sähköpostia suoraan osoitteeseen info@bizvision.fi.",
       "errorGeneric": "Jokin meni pieleen. Yritä uudelleen tai lähetä sähköpostia suoraan osoitteeseen info@bizvision.fi.",
-      "gdpr": "Viestiäsi käytetään vain yhteydenottoosi vastaamiseen. Ei seurantaa, ei tallennusta sähköpostin lisäksi."
+      "gdpr": "Viestiäsi käytetään vain yhteydenottoosi vastaamiseen. Ei seurantaa, ei tallennusta sähköpostin lisäksi. <link>Tietosuojaseloste</link>"
     },
     "process": {
       "eyebrow": "// Näin työskentelemme",
@@ -792,7 +793,7 @@
         "painPlaceholder": "esim. olemme aina jäljessä sähköposteissa",
         "submit": "Varaa ilmainen auditointi",
         "submitting": "Lähetetään…",
-        "privacyNote": "Vastauksiasi käytetään vain auditoinnin valmisteluun ja siihen liittyvään yhteydenpitoon. Ei seurantaa, ei tallennusta tämän sähköpostin lisäksi.",
+        "privacyNote": "Vastauksiasi käytetään vain auditoinnin valmisteluun ja siihen liittyvään yhteydenpitoon. Lue lisää <link>tietosuojaselosteesta</link>.",
         "requiredError": "Tämä kenttä on pakollinen.",
         "emailError": "Tarkista sähköpostiosoite.",
         "rateLimitError": "Liikaa lähetyksiä. Yritä hetken kuluttua uudelleen tai lähetä sähköpostia suoraan osoitteeseen info@bizvision.fi.",

@@ -3,6 +3,7 @@
 import { useLocale } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
+import { privacyPath } from "@/lib/seo";
 
 export default function LocaleSwitcher({ onSelect }: { onSelect?: () => void }) {
   const locale = useLocale();
@@ -22,7 +23,9 @@ export default function LocaleSwitcher({ onSelect }: { onSelect?: () => void }) 
             type="button"
             onClick={() => {
               onSelect?.();
-              router.replace(pathname, { locale: loc });
+              // The privacy notice has a different slug per locale.
+              const isPrivacy = pathname === privacyPath("fi") || pathname === privacyPath("en");
+              router.replace(isPrivacy ? privacyPath(loc) : pathname, { locale: loc });
             }}
             aria-current={locale === loc ? "true" : undefined}
             className={
