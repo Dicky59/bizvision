@@ -688,17 +688,6 @@
       "cta": "Ota yhteyttä"
     }
   },
-  "ChatBot": {
-    "triggerLabel": "Kysy jotain",
-    "title": "BizVision-avustaja",
-    "eyebrow": "// kysy mitä vain",
-    "placeholder": "Kysy palveluistamme…",
-    "send": "Lähetä viesti",
-    "close": "Sulje chat",
-    "thinking": "Mietitään…",
-    "welcomeMessage": "Hei — olen BizVisionin avustaja. Kysy palveluistamme, työskentelytavoistamme tai siitä, sopisimmeko projektiisi.",
-    "errorMessage": "Jokin meni pieleen. Yritä uudelleen tai lähetä sähköpostia suoraan osoitteeseen info@bizvision.fi."
-  },
   "AiAudit": {
     "meta": {
       "title": "Ilmainen tekoälyauditointi | BizVision",
