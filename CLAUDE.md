@@ -11,7 +11,7 @@ rolling it across the other pages.
 
 Marketing site for **BizVision** — an AI-native software
 development consultancy run by a senior freelance engineer. Six pages, plus a
-site-wide AI chatbot.
+site-wide AI assistant (an external widget, see §8).
 
 **Positioning:** senior-level execution, AI-accelerated engineering, full-stack +
 UX + AI as one capability, no agency overhead, EU/GDPR-aware. Clients are Finnish
@@ -177,30 +177,24 @@ Use the exact copy provided. Hero on `--hero-bg`; everything else on `--paper`.
 
 ---
 
-## 8. AI chatbot (Phase 3 — do not build until the site is up)
+## 8. AI assistant (external widget)
 
-A site-wide assistant. It's also a proof point — the AI-native consultancy should
-have a tasteful AI assistant on its own site.
+The assistant is a separate service (repo `bizvision-agents`) at
+`https://agents.bizvision.fi`. **No agent logic, model SDK or API keys in this
+repo.** The site only embeds it:
 
-**Architecture:**
-
-- Route Handler `src/app/api/chat/route.ts` (Node runtime), streaming responses
-- `@anthropic-ai/sdk`, key in `ANTHROPIC_API_KEY` env var (Vercel) —
-  **never** exposed client-side
-- System prompt grounds the assistant in BizVision's services and positioning and
-  steers toward "discuss your project" / the contact flow. The site is small
-  enough that the content goes straight in the system prompt — **no RAG / vector
-  DB needed.**
-- the system prompt content lives in `content/chatbox-content.md`
-- Model: **`claude-haiku-4-5`** is plenty for a lead-gen assistant and cheap; bump
-  to **`claude-sonnet-4-6`** only if answer quality needs it.
-
-**Gotcha to handle:** a public chatbot is an exposed cost surface. Add basic
-**rate limiting** (per-IP, e.g. Upstash/Vercel KV) so the API bill can't be
-abused. Flag this in the plan.
-
-**UI:** floating widget — accessible (focus trap, aria labels, keyboard), respects
-reduced motion, matches the design tokens.
+- `src/app/[locale]/layout.tsx` loads `widget.v1.js` with `next/script` and
+  `data-tenant="bizvision"`.
+- No `data-lang`: the widget follows `<html lang>`, including client-side locale
+  switches.
+- `MobileMenu.tsx` sets `data-bizvision-hidden` on `<html>` while the menu is
+  open.
+- Only `bizvision.fi` and `www.bizvision.fi` are allowed origins, so the widget
+  does not work on localhost or Vercel previews.
+- The privacy notices in `content/` describe the widget's data handling. Keep
+  them in step with it.
+- There is no CSP yet. If one is added, `script-src` and `connect-src` must allow
+  `https://agents.bizvision.fi`.
 
 ---
 
@@ -214,6 +208,6 @@ reduced motion, matches the design tokens.
 - **Phase 2 — Remaining pages:** ✓ Pages 2–3 complete (Digital Development, AI Automation).
   ✓ Pages 4–5 complete (Consulting & Architecture, About & Contact). All five page content
   files are in `content/`. Contact is merged into the About page — no standalone Contact route.
-- **Phase 3 — Chatbot:** API route + widget + rate limiting.
+- **Phase 3 — Chatbot:** ✓ replaced by the external widget (§8).
 - **Phase 4 — Polish & ship:** metadata/SEO, OG images, sitemap, robots,
   Lighthouse + a11y pass, deploy to Vercel, wire `www.bizvision.fi`.

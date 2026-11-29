@@ -7,7 +7,8 @@ export default function AuditFooter({
   content: AuditContent["footer"];
 }) {
   return (
-    <footer className="py-8">
+    // Extra bottom padding keeps the link clear of the fixed chat launcher.
+    <footer className="pt-8 pb-24">
       <div className="mx-auto max-w-5xl px-6 lg:px-8 flex flex-wrap items-center justify-between gap-3 text-[13px] text-taupe">
         <span>{content.location}</span>
         <Link

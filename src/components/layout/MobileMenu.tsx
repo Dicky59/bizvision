@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { Link } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
 import HashLink from "@/components/shared/HashLink";
 import {
   Sheet,
@@ -43,6 +43,21 @@ export default function MobileMenu({
 }: MobileMenuProps) {
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
+
+  // Close on any route change (including browser Back), adjusting state during
+  // render rather than in an effect.
+  const pathname = usePathname();
+  const [lastPathname, setLastPathname] = useState(pathname);
+  if (pathname !== lastPathname) {
+    setLastPathname(pathname);
+    setOpen(false);
+  }
+
+  // Hide the chat widget, which would otherwise sit on top of the sheet.
+  useEffect(() => {
+    document.documentElement.toggleAttribute("data-bizvision-hidden", open);
+    return () => document.documentElement.removeAttribute("data-bizvision-hidden");
+  }, [open]);
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>

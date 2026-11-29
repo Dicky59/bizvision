@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import Script from "next/script";
 import {
   Hanken_Grotesk,
   JetBrains_Mono,
@@ -109,6 +110,13 @@ export default async function LocaleLayout({ children, params }: Props) {
         </a>
         <NextIntlClientProvider messages={messages}>{children}</NextIntlClientProvider>
         <Analytics />
+        {/* AI assistant, served by bizvision-agents. No data-lang: it would pin the
+            language, while without it the widget follows <html lang>. */}
+        <Script
+          src="https://agents.bizvision.fi/widget.v1.js"
+          data-tenant="bizvision"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

@@ -33,7 +33,7 @@ export async function POST(request: Request) {
     return Response.json({ ok: true });
   }
 
-  // 4. Rate limiting (same pattern as /api/chat)
+  // 4. Rate limiting
   const upstashConfigured =
     process.env.UPSTASH_REDIS_REST_URL && process.env.UPSTASH_REDIS_REST_TOKEN;
 

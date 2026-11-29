@@ -1,6 +1,6 @@
 # Tietosuojaseloste
 
-**Versio 2026-11 · Päivitetty 23.11.2026**
+**Versio 2026-11 · Päivitetty 29.11.2026**
 
 Tässä selosteessa kerromme, miten BizVision Oy käsittelee henkilötietoja verkkosivustollamme bizvision.fi, sen yhteydenotto- ja auditointilomakkeissa, ajanvarauksessa sekä sivuston chat-avustajassa.
 
@@ -33,7 +33,7 @@ Sivustolla on tekoälyä käyttävä chat-avustaja, joka vastaa kysymyksiin sivu
 
 - kirjoittamasi viestit ja avustajan vastaukset
 - keskustelun kielen ja sivun osoitteen, jolla keskustelu käytiin
-- satunnaisen selaintunnisteen, jolla saman selaimen keskustelut yhdistetään toisiinsa (tunniste ei sisällä nimeäsi tai muita tietojasi)
+- satunnaisen tunnisteen, jolla saman välilehden istunnon aikana käydyt keskustelut yhdistetään toisiinsa (tunniste ei sisällä nimeäsi tai muita tietojasi)
 
 Viestisi lähetetään vastausten tuottamista varten tekoälypalveluille (ks. kohta 4). Käytämme keskusteluja myös palvelun laadun ja virheettömyyden seurantaan.
 
@@ -45,7 +45,7 @@ Chat-avustaja tuottaa vastaukset automaattisesti, eikä se tee sinua koskevia p�
 
 ### Yhteydenottopyyntö chatissa
 
-Jos jätät chatissa yhteydenottopyynnön, käsittelemme nimesi, sähköpostiosoitteesi, puhelinnumerosi (jos annat sen), viestisi sekä ajankohdan, jolloin hyväksyit tämän selosteen. Pyynnön mukana välitetään tiivistelmä käymästäsi keskustelusta, jotta voimme vastata asiaasi oikein.
+Jos jätät chatissa yhteydenottopyynnön, käsittelemme nimesi, sähköpostiosoitteesi, puhelinnumerosi (jos annat sen), viestisi sekä ajankohdan, jolloin pyysit yhteydenottoa. Pyynnön mukana välitetään tiivistelmä käymästäsi keskustelusta, jotta voimme vastata asiaasi oikein.
 
 **Peruste:** pyyntösi perusteella tehtävät sopimusta edeltävät toimenpiteet ja oikeutettu etumme (6 artiklan 1 kohdan b ja f alakohta).
 
@@ -57,7 +57,7 @@ Käytämme Vercel Web Analytics -palvelua, joka kerää koostettuja tilastoja si
 
 ### Tietoturva ja väärinkäytösten estäminen
 
-Käsittelemme IP-osoitteita lyhytaikaisesti lomakkeiden ja chatin väärinkäytön estämiseksi (esimerkiksi viestien määrän rajoittamiseen) sekä palvelinten teknisissä lokeissa.
+Käsittelemme IP-osoitteita lyhytaikaisesti lomakkeiden ja chatin väärinkäytön estämiseksi (esimerkiksi viestien määrän rajoittamiseen) sekä palvelinten teknisissä lokeissa. Chat-avustajan palvelin ei kirjoita IP-osoitteita lokeihinsa.
 
 **Peruste:** oikeutettu etumme suojata palveluamme (6 artiklan 1 kohdan f alakohta).
 
@@ -66,7 +66,9 @@ Käsittelemme IP-osoitteita lyhytaikaisesti lomakkeiden ja chatin väärinkäyt�
 | Tieto | Säilytysaika |
 |---|---|
 | Chat-keskustelut | 90 päivää, minkä jälkeen ne poistetaan automaattisesti |
-| Yhteydenottopyynnöt (lomakkeet ja chat) | 12 kuukautta viimeisestä yhteydenpidosta, ellei asiakassuhdetta synny |
+| Chatin yhteydenottopyynnöt (chat-avustajan järjestelmässä) | 365 päivää lähettämisestä |
+| Yhteydenottopyyntöjen ilmoitussähköpostit postilaatikossamme | 12 kuukautta |
+| Lomakkeiden yhteydenotot | 12 kuukautta viimeisestä yhteydenpidosta, ellei asiakassuhdetta synny |
 | Asiakassuhteeseen liittyvät tiedot | asiakassuhteen ajan ja lakisääteisten säilytysvelvoitteiden (esim. kirjanpito) mukaan |
 | Väärinkäytösten estoon käytetyt IP-osoitteet | enintään vuorokauden |
 
@@ -77,14 +79,14 @@ Emme myy tai luovuta henkilötietoja markkinointitarkoituksiin. Käytämme seura
 | Palvelu | Käyttötarkoitus |
 |---|---|
 | Vercel Inc. | Sivuston ylläpito ja kävijätilastot |
-| Resend | Lomakkeiden ja chatin ilmoitussähköpostien lähetys |
+| Resend | Lomakkeiden ja chatin ilmoitussähköpostien lähetys. Yhdysvallat / EU Resendin tietojenkäsittelysopimuksen mukaisesti, ks. kohta 5 |
 | Fastmail | Yrityksemme sähköposti |
 | Upstash | Väärinkäytösten estäminen (viestimäärien rajoitus) |
 | Cal.com | Ajanvaraus |
-| Anthropic PBC | Chat-avustajan vastausten tuottaminen (tekoälymalli) |
-| OpenAI | Chat-kysymysten ja sivuston sisällön muuntaminen hakua varten (tekstiupotukset) |
-| Neon | Chat-avustajan tietokanta (EU) |
-| Hetzner Online GmbH | Chat-avustajan palvelin (Suomi) |
+| Anthropic PBC | Chat-avustajan vastausten tuottaminen viestisi ja sivustolta haetun sisällön perusteella (tekoälymalli). Yhdysvallat, ks. kohta 5 |
+| OpenAI | Chat-kysymysten ja sivuston sisällön muuntaminen hakua varten (tekstiupotukset). Yhdysvallat, ks. kohta 5 |
+| Neon (Databricks) | Chat-keskustelujen ja yhteydenottopyyntöjen tietokanta. Frankfurt, Saksa (AWS eu-central-1) |
+| Hetzner Online GmbH | Chat-avustajan rajapintapalvelimen ylläpito (IP-osoitteet ja keskusteluliikenne kulkevat sen kautta). Helsinki, Suomi (EU) |
 
 Anthropic ja OpenAI eivät sopimusehtojensa mukaan käytä rajapinnan kautta lähetettyjä tietoja tekoälymalliensa kouluttamiseen.
 
@@ -96,7 +98,7 @@ Osa palveluntarjoajistamme sijaitsee Yhdysvalloissa tai käsittelee tietoja siel
 
 Sivustomme ei käytä seurantaevästeitä. Kävijätilastomme toimivat ilman evästeitä.
 
-Chat-avustaja tallentaa selaimesi tallennustilaan satunnaisen tunnisteen sekä meneillään olevan keskustelun, jotta keskustelu säilyy, kun siirryt sivulta toiselle. Keskustelu poistuu selaimesta, kun suljet välilehden. Tallennus on välttämätöntä palvelun toiminnalle, jota itse pyydät.
+Chat-avustaja tallentaa satunnaisen tunnisteen ja meneillään olevan keskustelun selaimesi istuntokohtaiseen tallennustilaan (session storage) vasta, kun lähetät ensimmäisen viestisi, jotta keskustelu säilyy, kun siirryt sivulta toiselle. Molemmat poistuvat, kun suljet välilehden. Tallennus on välttämätöntä palvelun toiminnalle, jota itse pyydät.
 
 Cal.com voi asettaa omia evästeitään, kun avaat ajanvarausikkunan.
 
