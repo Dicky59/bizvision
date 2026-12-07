@@ -1,7 +1,16 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
+import { resolveAssessmentMode } from "./src/lib/assessment/mode";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
+
+// Assessment API: real or fixture mock. Throws (fails the build) if a production
+// build would run on the mock. See src/lib/assessment/mode.ts.
+const assessment = resolveAssessmentMode({
+  api: process.env.NEXT_PUBLIC_ASSESSMENT_API,
+  mock: process.env.NEXT_PUBLIC_ASSESSMENT_MOCK,
+  vercelEnv: process.env.VERCEL_ENV,
+});
 
 // Default locale is fi (unprefixed). Explicit 301s throughout: `permanent: true`
 // would emit 308. Next's built-in trailing-slash redirect is also 308 and runs
@@ -10,6 +19,10 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 // Finnish URLs.
 const nextConfig: NextConfig = {
   skipTrailingSlashRedirect: true,
+  env: {
+    ASSESSMENT_MODE: assessment.mode,
+    ASSESSMENT_API_BASE: assessment.apiBase,
+  },
   async redirects() {
     return [
       // Legacy standalone audit page → locale routing (before generic /fi rules).
