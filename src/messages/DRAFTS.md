@@ -25,13 +25,13 @@ rule, so the site now uses both. Not changed here; your call.
 
 | Key | fi | en |
 |---|---|---|
-| `Assessment.meta.flow.title` | Tekoälykartoitus yrityksellesi | BizVision | AI assessment for your company | BizVision |
+| `Assessment.meta.flow.title` | Tekoälykartoitus yrityksellesi \| BizVision | AI assessment for your company \| BizVision |
 | `Assessment.meta.flow.description` | Automaattinen tekoälykartoitus verkkosivusi julkisten sivujen perusteella: prosessit, joita tekoäly voisi auttaa hoitamaan, ja arvio niihin kuluvasta ajasta. | An automated AI assessment based on your website's public pages: processes AI could help with, and an estimate of the time they take. |
-| `Assessment.meta.report.title` | Kartoituksen raportti | BizVision | Assessment report | BizVision |
+| `Assessment.meta.report.title` | Kartoituksen raportti \| BizVision | Assessment report \| BizVision |
 | `Assessment.meta.report.description` | Tekoälykartoituksen raportti. | Your AI assessment report. |
-| `Assessment.meta.unsubscribe.title` | Muistutusviestit | BizVision | Reminder emails | BizVision |
+| `Assessment.meta.unsubscribe.title` | Muistutusviestit \| BizVision | Reminder emails \| BizVision |
 | `Assessment.meta.unsubscribe.description` | Peru tekoälykartoituksen muistutusviestit. | Stop the AI assessment reminder emails. |
-| `Bot.meta.title` | BizVisionBot | BizVision | BizVisionBot | BizVision |
+| `Bot.meta.title` | BizVisionBot \| BizVision | BizVisionBot \| BizVision |
 | `Bot.meta.description` | Mikä BizVisionBot on, mitä se lukee ja miten sen voi estää robots.txt-tiedostolla. | What BizVisionBot is, what it reads and how to block it with robots.txt. |
 
 ## Flow page intro
