@@ -219,6 +219,16 @@ test.describe("headers, routes, sitemap", () => {
     });
   }
 
+  test("real-transport build: no mock banner on any assessment page", async ({ page }) => {
+    await fakeApi(page);
+    for (const path of ["/kartoitus", "/en/assessment", "/kartoitus/raportti", "/en/assessment/report", "/kartoitus/lopeta", "/en/assessment/unsubscribe"]) {
+      await page.goto(path);
+      await expect(page.locator("h1")).toBeVisible();
+      await expect(page.getByTestId("assessment-mock-banner")).toHaveCount(0);
+      await expect(page.getByText(/testidataa|uses test data/)).toHaveCount(0);
+    }
+  });
+
   test("the sitemap lists none of the new pages while the switch is off", async ({ request }) => {
     const xml = await (await request.get("/sitemap.xml")).text();
     expect(xml).toContain("https://www.bizvision.fi/ai-audit");

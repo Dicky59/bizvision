@@ -839,7 +839,7 @@
     },
     "page": {
       "eyebrow": "// AI assessment",
-      "heading": "Where could AI save your company time?",
+      "heading": "Where could AI make your company more efficient?",
       "intro": "Enter your website address and a few details about your company. You see a short preview right away of tasks where AI could help, with an estimate of the time they take. The full report opens when you give your name and email.",
       "automatedNote": "The assessment is automated: AI makes it from your website's public pages. It is an indicative estimate, not an exact calculation.",
       "botNote": "Your site is read by our web reader, BizVisionBot. <bot>How it works.</bot>"

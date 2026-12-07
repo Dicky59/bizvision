@@ -4,6 +4,7 @@ import { ASSESSMENT_LAUNCHED } from "@/lib/assessment/launch";
 import { botHref } from "@/lib/assessment/paths";
 import { splitSlugMeta } from "@/lib/seo";
 import AssessmentFlow from "./AssessmentFlow";
+import MockModeBanner from "./MockModeBanner";
 
 export async function flowMetadata(locale: string): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "Assessment.meta.flow" });
@@ -21,6 +22,7 @@ export default async function FlowPage({ locale }: { locale: string }) {
 
   return (
     <>
+      <MockModeBanner locale={locale} />
       <section className="bg-hero-bg text-hero-text">
         <div className="mx-auto max-w-3xl px-6 lg:px-8 py-16 lg:py-20">
           <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-ochre-lite mb-6">{t("eyebrow")}</p>
