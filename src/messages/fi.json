@@ -821,5 +821,192 @@
   },
   "Layout": {
     "skipToContent": "Siirry pääsisältöön"
+  },
+  "Assessment": {
+    "meta": {
+      "flow": {
+        "title": "Tekoälykartoitus yrityksellesi | BizVision",
+        "description": "Automaattinen tekoälykartoitus verkkosivusi julkisten sivujen perusteella: prosessit, joita tekoäly voisi auttaa hoitamaan, ja arvio niihin kuluvasta ajasta."
+      },
+      "report": {
+        "title": "Kartoituksen raportti | BizVision",
+        "description": "Tekoälykartoituksen raportti."
+      },
+      "unsubscribe": {
+        "title": "Muistutusviestit | BizVision",
+        "description": "Peru tekoälykartoituksen muistutusviestit."
+      }
+    },
+    "page": {
+      "eyebrow": "// tekoälykartoitus",
+      "heading": "Missä tekoäly voisi säästää yrityksesi aikaa?",
+      "intro": "Anna verkkosivusi osoite ja muutama tieto yrityksestäsi. Saat lyhyen raportin prosesseista, joita tekoäly voisi auttaa hoitamaan, ja arvion niihin kuluvasta ajasta.",
+      "automatedNote": "Kartoitus on automaattinen: tekoäly tekee sen sivustosi julkisten sivujen perusteella. Se on suuntaa antava arvio, ei tarkka laskelma.",
+      "botNote": "Sivustosi lukee verkkolukijamme BizVisionBot. <bot>Lue, miten se toimii.</bot>"
+    },
+    "form": {
+      "urlLabel": "Verkkosivusi osoite",
+      "urlPlaceholder": "esimerkki.fi",
+      "industryLabel": "Toimiala",
+      "industryPlaceholder": "Valitse toimiala",
+      "industries": {
+        "accounting": "Tilitoimisto ja taloushallinto",
+        "legal": "Lakiasiaintoimisto",
+        "property": "Kiinteistönvälitys ja isännöinti",
+        "construction": "Rakentaminen ja remontointi",
+        "retail": "Kauppa ja verkkokauppa",
+        "health": "Terveys- ja hyvinvointipalvelut",
+        "hospitality": "Ravintola ja majoitus",
+        "it": "IT ja ohjelmistot",
+        "logistics": "Logistiikka ja kuljetus",
+        "manufacturing": "Teollisuus ja valmistus",
+        "consulting": "Asiantuntija- ja konsultointipalvelut",
+        "education": "Koulutus",
+        "association_public": "Yhdistys tai julkinen sektori",
+        "other": "Muu"
+      },
+      "sizeLabel": "Henkilöstön määrä",
+      "sizePlaceholder": "Valitse koko",
+      "sizeOption": "{size} henkilöä",
+      "visitorHasQuestion": "Onko sivustollasi jo jokin näistä?",
+      "visitorHasHint": "Valinnainen. Tämä auttaa meitä ehdottamaan jotain uutta.",
+      "visitorHas": {
+        "chat": "Chat",
+        "booking": "Verkkoajanvaraus",
+        "client_portal": "Asiakasportaali",
+        "newsletter": "Uutiskirje"
+      },
+      "painLabel": "Mikä yrityksessäsi vie eniten aikaa? (valinnainen)",
+      "painCounter": "{count}/{max} merkkiä",
+      "privacyNote": "Lomakkeen tiedot ja sivustoltasi luettu teksti käsitellään <privacy>tietosuojaselosteen</privacy> mukaisesti.",
+      "submit": "Tee kartoitus",
+      "submitting": "Aloitetaan…"
+    },
+    "honeypot": {
+      "label": "Fax",
+      "hint": "Jätä tämä kenttä tyhjäksi"
+    },
+    "fieldErrors": {
+      "summary": "Tarkista merkityt kentät.",
+      "required": "Tämä kenttä on pakollinen.",
+      "email": "Tarkista sähköpostiosoite.",
+      "consent": "Valitse tämä, jotta voimme avata raportin ja lähettää sen sinulle.",
+      "invalid": "Tarkista tämä kenttä."
+    },
+    "errors": {
+      "forbidden": "Kartoitus ei ole juuri nyt käytettävissä. Kokeile myöhemmin uudelleen tai varaa <audit>maksuton tekoälyauditointi</audit>.",
+      "invalidUrl": "Tarkista verkkosivun osoite, esimerkiksi esimerkki.fi.",
+      "rateLimited": "Tästä verkosta on tehty jo useita kartoituksia. Kokeile uudelleen myöhemmin.",
+      "dailyCap": "Kartoituksia on tänään tehty enimmäismäärä. Kokeile huomenna uudelleen tai varaa <audit>maksuton tekoälyauditointi</audit>.",
+      "unavailable": "Palvelu on tilapäisesti poissa käytöstä. Kokeile hetken päästä uudelleen.",
+      "failed": {
+        "unreachable": "Emme saaneet yhteyttä sivustoon. Tarkista osoite ja kokeile uudelleen.",
+        "blocked": "Sivusto esti lukemisen, joten emme voineet tehdä kartoitusta.",
+        "robots_disallowed": "Sivuston asetukset (robots.txt) eivät salli sen lukemista, joten emme tehneet kartoitusta.",
+        "internal": "Kartoituksessa tapahtui virhe. Kokeile uudelleen."
+      },
+      "auditOffer": "Haluatko käydä asian läpi ihmisen kanssa? Varaa <audit>maksuton tekoälyauditointi</audit>."
+    },
+    "progress": {
+      "heading": "Kartoitus on käynnissä",
+      "steps": {
+        "reading": "Luetaan verkkosivujasi",
+        "analysing": "Etsitään automaatiomahdollisuuksia",
+        "writing": "Kirjoitetaan raporttia"
+      },
+      "note": "Tämä kestää noin 1–2 minuuttia. Pidä tämä välilehti auki, kunnes raportti on valmis.",
+      "slow": "Tämä kestää tavallista kauemmin.",
+      "timeout": "Kartoitus ei valmistunut odotetussa ajassa. Voit tarkistaa tilanteen uudelleen tästä välilehdestä.",
+      "checkAgain": "Tarkista uudelleen",
+      "checking": "Tarkistetaan…"
+    },
+    "preview": {
+      "eyebrow": "// esikatselu",
+      "lockedHint": "Avaa koko raportti nähdäksesi loput",
+      "locked": "lukittu"
+    },
+    "unlock": {
+      "heading": "Koko raportti",
+      "intro": "Kerro nimesi ja sähköpostiosoitteesi, niin näet kaikki löydetyt mahdollisuudet.",
+      "nameLabel": "Nimi",
+      "emailLabel": "Sähköposti",
+      "contactConsent": "Lähetä raportti sähköpostiini. BizVision voi olla minuun yhteydessä raportin tiimoilta.",
+      "privacyLine": "Lue <privacy>tietosuojaseloste</privacy>.",
+      "reminderConsent": "Saa lähettää yhden muistutusviestin",
+      "submit": "Avaa koko raportti",
+      "submitting": "Avataan…",
+      "sentNote": "Lähetämme linkin raporttiin myös sähköpostiisi. Jos viestiä ei näy, tarkista roskapostikansio."
+    },
+    "report": {
+      "eyebrow": "// raportti",
+      "companyInBrief": "Yrityksesi lyhyesti",
+      "opportunities": "Mahdollisuudet",
+      "painPointNote": "Kertomasi aikaa vievä työ",
+      "whereToStart": "Mistä aloittaa",
+      "nextStep": "Seuraava askel",
+      "hours": "{range} h/vko (arvio)",
+      "hoursLabel": "Arvioitu aika",
+      "whyLabel": "Miksi tähän kuluu aikaa",
+      "howLabel": "Miten tekoäly voi auttaa",
+      "packageLabel": "Sopiva ratkaisu",
+      "buildsOnLabel": "Rakentuu olemassa olevan päälle",
+      "nextStepButton": "Varaa maksuton tekoälyauditointi"
+    },
+    "restart": "Tee uusi kartoitus",
+    "reportPage": {
+      "heading": "Tekoälykartoituksen raportti",
+      "loading": "Haetaan raporttia…",
+      "missingToken": "Linkistä puuttuu tunniste. Avaa linkki uudelleen sähköpostistasi.",
+      "expired": "Linkki on vanhentunut tai virheellinen. Raportit ovat avattavissa 90 päivää."
+    },
+    "unsubscribe": {
+      "heading": "Muistutusviestit",
+      "question": "Haluatko, ettemme lähetä sinulle muistutusviestejä?",
+      "explainer": "Emme lähetä muistutusta tähän osoitteeseen mistään tallessa olevasta kartoituksesta. Jos pyydät myöhemmin uuden raportin, lähetämme sen silti.",
+      "button": "Peru muistutusviestit",
+      "sending": "Perutaan…",
+      "done": "Valmis. Emme lähetä sinulle muistutusviestejä.",
+      "expired": "Linkki on vanhentunut tai virheellinen."
+    },
+    "cta": {
+      "home": {
+        "eyebrow": "// tekoälykartoitus",
+        "heading": "Mitä tekoäly voisi hoitaa yrityksessäsi?",
+        "body": "Automaattinen kartoitus verkkosivusi julkisten sivujen perusteella. Valmis noin 1–2 minuutissa, maksutta.",
+        "button": "Tee kartoitus"
+      },
+      "audit": {
+        "eyebrow": "// ennen auditointia",
+        "heading": "Haluatko ensin suuntaa antavan arvion?",
+        "body": "Tee automaattinen kartoitus verkkosivusi julkisten sivujen perusteella. Raportti on hyvä pohja maksuttomalle tekoälyauditoinnille.",
+        "button": "Tee kartoitus"
+      }
+    },
+    "insufficient": {
+      "heading": "Raporttia ei voitu laatia"
+    },
+    "failed": {
+      "heading": "Kartoitusta ei voitu tehdä"
+    }
+  },
+  "Bot": {
+    "meta": {
+      "title": "BizVisionBot | BizVision",
+      "description": "Mikä BizVisionBot on, mitä se lukee ja miten sen voi estää robots.txt-tiedostolla."
+    },
+    "heading": "BizVisionBot",
+    "intro": "BizVisionBot on BizVision Oy:n verkkolukija. Se lukee verkkosivuston julkisia sivuja kahdessa tilanteessa: kun joku pyytää sivustosta tekoälyautomaation kartoituksen osoitteessa bizvision.fi/kartoitus, ja kun BizVisionin asiakas haluaa oman sivustonsa sisällön chat-avustajansa tietopohjaksi.",
+    "whatHeading": "Mitä se tekee",
+    "what": [
+      "Kartoituksessa se lukee pyydetyltä sivustolta enintään 15 julkista sivua sekä robots.txt-tiedoston ja enintään viisi sivukarttaa yhdellä käynnillä, enintään noin 25 sekunnin ajan.",
+      "Se ei täytä lomakkeita, ei kirjaudu sisään eikä lataa PDF-tiedostoja.",
+      "Se noudattaa sivuston robots.txt-tiedostoa.",
+      "Kartoitusta varten luettu teksti säilytetään 7 päivää, ja se poistetaan seuraavassa päivittäisessä siivouksessa. Jos sama sivusto kartoitetaan uudelleen sinä aikana, lukija ei yleensä käy sivustolla uudelleen."
+    ],
+    "blockHeading": "Näin estät sen",
+    "blockIntro": "Lisää sivustosi robots.txt-tiedostoon:",
+    "blockAfter": "Kun lukija on estetty, sivustosta ei tehdä kartoitusta.",
+    "contactHeading": "Yhteystiedot",
+    "contactLabel": "Kysymykset ja pyynnöt:"
   }
 }

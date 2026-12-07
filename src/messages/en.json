@@ -821,5 +821,192 @@
   },
   "Layout": {
     "skipToContent": "Skip to main content"
+  },
+  "Assessment": {
+    "meta": {
+      "flow": {
+        "title": "AI assessment for your company | BizVision",
+        "description": "An automated AI assessment based on your website's public pages: processes AI could help with, and an estimate of the time they take."
+      },
+      "report": {
+        "title": "Assessment report | BizVision",
+        "description": "Your AI assessment report."
+      },
+      "unsubscribe": {
+        "title": "Reminder emails | BizVision",
+        "description": "Stop the AI assessment reminder emails."
+      }
+    },
+    "page": {
+      "eyebrow": "// AI assessment",
+      "heading": "Where could AI save your company time?",
+      "intro": "Enter your website address and a few details about your company. You get a short report on processes AI could help with, and an estimate of the time they take.",
+      "automatedNote": "The assessment is automated: AI makes it from your website's public pages. It is an indicative estimate, not an exact calculation.",
+      "botNote": "Your site is read by our web reader, BizVisionBot. <bot>How it works.</bot>"
+    },
+    "form": {
+      "urlLabel": "Your website address",
+      "urlPlaceholder": "example.com",
+      "industryLabel": "Industry",
+      "industryPlaceholder": "Choose an industry",
+      "industries": {
+        "accounting": "Accounting and financial services",
+        "legal": "Legal services",
+        "property": "Real estate and property management",
+        "construction": "Construction and renovation",
+        "retail": "Retail and e-commerce",
+        "health": "Health and wellbeing",
+        "hospitality": "Hospitality",
+        "it": "IT and software",
+        "logistics": "Logistics and transport",
+        "manufacturing": "Manufacturing",
+        "consulting": "Professional services and consulting",
+        "education": "Education",
+        "association_public": "Association or public sector",
+        "other": "Other"
+      },
+      "sizeLabel": "Company size",
+      "sizePlaceholder": "Choose a size",
+      "sizeOption": "{size} people",
+      "visitorHasQuestion": "Does your website already have any of these?",
+      "visitorHasHint": "Optional. This helps us suggest something new.",
+      "visitorHas": {
+        "chat": "Chat",
+        "booking": "Online booking",
+        "client_portal": "Client portal",
+        "newsletter": "Newsletter"
+      },
+      "painLabel": "What takes the most time in your company? (optional)",
+      "painCounter": "{count}/{max} characters",
+      "privacyNote": "We process the form details and the text read from your site as described in the <privacy>privacy notice</privacy>.",
+      "submit": "Start the assessment",
+      "submitting": "Starting…"
+    },
+    "honeypot": {
+      "label": "Fax",
+      "hint": "Leave this field empty"
+    },
+    "fieldErrors": {
+      "summary": "Please check the marked fields.",
+      "required": "This field is required.",
+      "email": "Please enter a valid email address.",
+      "consent": "Tick this box to open the report and get it by email.",
+      "invalid": "Please check this field."
+    },
+    "errors": {
+      "forbidden": "The assessment is not available right now. Please try again later or book <audit>the free AI audit</audit>.",
+      "invalidUrl": "Check the website address, for example example.com.",
+      "rateLimited": "Several assessments have already been made from this network. Please try again later.",
+      "dailyCap": "Today's assessments are fully booked. Please try again tomorrow or book <audit>the free AI audit</audit>.",
+      "unavailable": "The service is temporarily unavailable. Please try again shortly.",
+      "failed": {
+        "unreachable": "We could not reach the website. Check the address and try again.",
+        "blocked": "The website blocked our reader, so we could not make the assessment.",
+        "robots_disallowed": "The website's settings (robots.txt) do not allow reading it, so we did not make the assessment.",
+        "internal": "Something went wrong with the assessment. Please try again."
+      },
+      "auditOffer": "Want to go through it with a person? Book <audit>the free AI audit</audit>."
+    },
+    "progress": {
+      "heading": "Your assessment is running",
+      "steps": {
+        "reading": "Reading your website",
+        "analysing": "Looking for automation opportunities",
+        "writing": "Writing your report"
+      },
+      "note": "This takes about 1–2 minutes. Keep this tab open until the report is ready.",
+      "slow": "This is taking longer than usual.",
+      "timeout": "The assessment did not finish in the expected time. You can check again from this tab.",
+      "checkAgain": "Check again",
+      "checking": "Checking…"
+    },
+    "preview": {
+      "eyebrow": "// preview",
+      "lockedHint": "Unlock the full report to see the rest",
+      "locked": "locked"
+    },
+    "unlock": {
+      "heading": "The full report",
+      "intro": "Enter your name and email to see all the opportunities we found.",
+      "nameLabel": "Name",
+      "emailLabel": "Email",
+      "contactConsent": "Send the report to my email. BizVision may contact me about the report.",
+      "privacyLine": "Read the <privacy>privacy notice</privacy>.",
+      "reminderConsent": "Send me one reminder email about the assessment",
+      "submit": "Open the full report",
+      "submitting": "Opening…",
+      "sentNote": "We'll also send a link to the report to your email. If you don't see it, check your spam folder."
+    },
+    "report": {
+      "eyebrow": "// report",
+      "companyInBrief": "Your company in brief",
+      "opportunities": "Opportunities",
+      "painPointNote": "What you told us takes time",
+      "whereToStart": "Where to start",
+      "nextStep": "Next step",
+      "hours": "{range} h/week (estimate)",
+      "hoursLabel": "Estimated time",
+      "whyLabel": "Why it takes time",
+      "howLabel": "How AI can help",
+      "packageLabel": "Matching solution",
+      "buildsOnLabel": "Builds on what you have",
+      "nextStepButton": "Book the free AI audit"
+    },
+    "restart": "Start a new assessment",
+    "reportPage": {
+      "heading": "Your AI assessment report",
+      "loading": "Loading the report…",
+      "missingToken": "This link is incomplete. Open it again from your email.",
+      "expired": "This link has expired or is not valid. Reports can be opened for 90 days."
+    },
+    "unsubscribe": {
+      "heading": "Reminder emails",
+      "question": "Do you want us to stop sending you reminder emails?",
+      "explainer": "We won't send a reminder to this address about any assessment we still hold. If you request a new report later, we'll still send it.",
+      "button": "Stop reminder emails",
+      "sending": "Stopping…",
+      "done": "Done. We won't send you reminder emails.",
+      "expired": "This link has expired or is not valid."
+    },
+    "cta": {
+      "home": {
+        "eyebrow": "// AI assessment",
+        "heading": "What could AI handle in your company?",
+        "body": "An automated assessment based on your website's public pages. Ready in about 1–2 minutes, free of charge.",
+        "button": "Start the assessment"
+      },
+      "audit": {
+        "eyebrow": "// before the audit",
+        "heading": "Want an indicative estimate first?",
+        "body": "Run an automated assessment based on your website's public pages. The report is a good starting point for the free AI audit.",
+        "button": "Start the assessment"
+      }
+    },
+    "insufficient": {
+      "heading": "We could not write a report"
+    },
+    "failed": {
+      "heading": "The assessment could not be made"
+    }
+  },
+  "Bot": {
+    "meta": {
+      "title": "BizVisionBot | BizVision",
+      "description": "What BizVisionBot is, what it reads and how to block it with robots.txt."
+    },
+    "heading": "BizVisionBot",
+    "intro": "BizVisionBot is BizVision Oy's web reader. It reads a website's public pages in two cases: when someone requests an AI automation assessment of the site at bizvision.fi/kartoitus, and when a BizVision customer wants their own site's content as the knowledge base for their chat assistant.",
+    "whatHeading": "What it does",
+    "what": [
+      "For an assessment, it reads at most 15 public pages of the requested site, plus robots.txt and up to five sitemap files, in one visit, for at most about 25 seconds.",
+      "It does not fill in forms, log in or download PDF files.",
+      "It follows the site's robots.txt.",
+      "Text read for an assessment is kept for 7 days and deleted at the next daily cleanup. If the same site is assessed again within that time, the reader usually does not visit again."
+    ],
+    "blockHeading": "How to block it",
+    "blockIntro": "Add this to your site's robots.txt:",
+    "blockAfter": "When the reader is blocked, no assessment of the site is made.",
+    "contactHeading": "Contact",
+    "contactLabel": "Questions and requests:"
   }
 }
