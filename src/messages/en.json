@@ -826,7 +826,7 @@
     "meta": {
       "flow": {
         "title": "AI assessment for your company | BizVision",
-        "description": "An automated AI assessment based on your website's public pages: processes AI could help with, and an estimate of the time they take."
+        "description": "An automated AI assessment based on your website's public pages: tasks where AI could help, and an estimate of the time they take."
       },
       "report": {
         "title": "Assessment report | BizVision",
@@ -840,7 +840,7 @@
     "page": {
       "eyebrow": "// AI assessment",
       "heading": "Where could AI save your company time?",
-      "intro": "Enter your website address and a few details about your company. You get a short report on processes AI could help with, and an estimate of the time they take.",
+      "intro": "Enter your website address and a few details about your company. You see a short preview right away of tasks where AI could help, with an estimate of the time they take. The full report opens when you give your name and email.",
       "automatedNote": "The assessment is automated: AI makes it from your website's public pages. It is an indicative estimate, not an exact calculation.",
       "botNote": "Your site is read by our web reader, BizVisionBot. <bot>How it works.</bot>"
     },
@@ -905,7 +905,7 @@
         "robots_disallowed": "The website's settings (robots.txt) do not allow reading it, so we did not make the assessment.",
         "internal": "Something went wrong with the assessment. Please try again."
       },
-      "auditOffer": "Want to go through it with a person? Book <audit>the free AI audit</audit>."
+      "auditOffer": "Want to go through it with us? Book <audit>the free AI audit</audit>."
     },
     "progress": {
       "heading": "Your assessment is running",
@@ -962,7 +962,7 @@
     "unsubscribe": {
       "heading": "Reminder emails",
       "question": "Do you want us to stop sending you reminder emails?",
-      "explainer": "We won't send a reminder to this address about any assessment we still hold. If you request a new report later, we'll still send it.",
+      "explainer": "After this we won't send reminders about earlier assessments to this address. If you request a new report later, we'll still send it.",
       "button": "Stop reminder emails",
       "sending": "Stopping…",
       "done": "Done. We won't send you reminder emails.",

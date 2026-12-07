@@ -826,7 +826,7 @@
     "meta": {
       "flow": {
         "title": "Tekoälykartoitus yrityksellesi | BizVision",
-        "description": "Automaattinen tekoälykartoitus verkkosivusi julkisten sivujen perusteella: prosessit, joita tekoäly voisi auttaa hoitamaan, ja arvio niihin kuluvasta ajasta."
+        "description": "Automaattinen tekoälykartoitus sivustosi julkisten sivujen perusteella: työvaiheet, joissa tekoäly voisi auttaa, ja arvio niihin kuluvasta ajasta."
       },
       "report": {
         "title": "Kartoituksen raportti | BizVision",
@@ -840,9 +840,9 @@
     "page": {
       "eyebrow": "// tekoälykartoitus",
       "heading": "Missä tekoäly voisi säästää yrityksesi aikaa?",
-      "intro": "Anna verkkosivusi osoite ja muutama tieto yrityksestäsi. Saat lyhyen raportin prosesseista, joita tekoäly voisi auttaa hoitamaan, ja arvion niihin kuluvasta ajasta.",
+      "intro": "Anna sivustosi osoite ja muutama tieto yrityksestäsi. Näet heti lyhyen esikatselun työvaiheista, joissa tekoäly voisi auttaa, ja arvion niihin kuluvasta ajasta. Koko raportti avautuu, kun annat nimesi ja sähköpostiosoitteesi.",
       "automatedNote": "Kartoitus on automaattinen: tekoäly tekee sen sivustosi julkisten sivujen perusteella. Se on suuntaa antava arvio, ei tarkka laskelma.",
-      "botNote": "Sivustosi lukee verkkolukijamme BizVisionBot. <bot>Lue, miten se toimii.</bot>"
+      "botNote": "Verkkolukijamme BizVisionBot lukee sivustosi. <bot>Lue, miten se toimii.</bot>"
     },
     "form": {
       "urlLabel": "Verkkosivusi osoite",
@@ -905,7 +905,7 @@
         "robots_disallowed": "Sivuston asetukset (robots.txt) eivät salli sen lukemista, joten emme tehneet kartoitusta.",
         "internal": "Kartoituksessa tapahtui virhe. Kokeile uudelleen."
       },
-      "auditOffer": "Haluatko käydä asian läpi ihmisen kanssa? Varaa <audit>maksuton tekoälyauditointi</audit>."
+      "auditOffer": "Haluatko käydä tilanteen läpi kanssamme? Varaa <audit>maksuton tekoälyauditointi</audit>."
     },
     "progress": {
       "heading": "Kartoitus on käynnissä",
@@ -962,7 +962,7 @@
     "unsubscribe": {
       "heading": "Muistutusviestit",
       "question": "Haluatko, ettemme lähetä sinulle muistutusviestejä?",
-      "explainer": "Emme lähetä muistutusta tähän osoitteeseen mistään tallessa olevasta kartoituksesta. Jos pyydät myöhemmin uuden raportin, lähetämme sen silti.",
+      "explainer": "Tämän jälkeen emme lähetä tähän osoitteeseen muistutuksia aiemmista kartoituksista. Jos pyydät myöhemmin uuden raportin, lähetämme sen silti.",
       "button": "Peru muistutusviestit",
       "sending": "Perutaan…",
       "done": "Valmis. Emme lähetä sinulle muistutusviestejä.",
@@ -972,13 +972,13 @@
       "home": {
         "eyebrow": "// tekoälykartoitus",
         "heading": "Mitä tekoäly voisi hoitaa yrityksessäsi?",
-        "body": "Automaattinen kartoitus verkkosivusi julkisten sivujen perusteella. Valmis noin 1–2 minuutissa, maksutta.",
+        "body": "Automaattinen kartoitus sivustosi julkisten sivujen perusteella. Valmis noin 1–2 minuutissa, maksutta.",
         "button": "Tee kartoitus"
       },
       "audit": {
         "eyebrow": "// ennen auditointia",
         "heading": "Haluatko ensin suuntaa antavan arvion?",
-        "body": "Tee automaattinen kartoitus verkkosivusi julkisten sivujen perusteella. Raportti on hyvä pohja maksuttomalle tekoälyauditoinnille.",
+        "body": "Tee automaattinen kartoitus sivustosi julkisten sivujen perusteella. Raportti on hyvä pohja maksuttomalle tekoälyauditoinnille.",
         "button": "Tee kartoitus"
       }
     },
