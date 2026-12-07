@@ -11,6 +11,7 @@ import GuaranteesSection from "@/components/homepage/GuaranteesSection";
 import ExperienceSection from "@/components/homepage/ExperienceSection";
 import ClosingCtaSection from "@/components/homepage/ClosingCtaSection";
 import AuditCtaBand from "@/components/shared/AuditCtaBand";
+import AssessmentCtaBand from "@/components/assessment/AssessmentCtaBand";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -38,6 +39,8 @@ export default async function HomePage({ params }: Props) {
       <ProcessSection />
       <GuaranteesSection />
       <ExperienceSection />
+      {/* Renders nothing until the assessment launches. */}
+      <AssessmentCtaBand variant="home" />
       <AuditCtaBand />
       <ClosingCtaSection />
     </>

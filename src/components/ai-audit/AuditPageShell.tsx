@@ -8,6 +8,7 @@ import AuditFooter from "@/components/ai-audit/AuditFooter";
 import CalEmbedScript from "@/components/ai-audit/CalEmbedScript";
 import NumberedStepper from "@/components/shared/NumberedStepper";
 import CalloutBand from "@/components/shared/CalloutBand";
+import AssessmentCtaBand from "@/components/assessment/AssessmentCtaBand";
 import type { AuditContent } from "@/components/ai-audit/types";
 
 /** The full /ai-audit section tree, rendered for the active locale. */
@@ -40,6 +41,8 @@ export default function AuditPageShell({
         />
       </div>
       <AuditCredibility content={content.credibility} />
+      {/* Renders nothing until the assessment launches. */}
+      <AssessmentCtaBand variant="audit" />
       <AuditRequestSection content={content.request} />
       <AuditFaq content={content.faq} />
       <AuditFooter content={content.footer} />
