@@ -1,13 +1,12 @@
-import { localizedPath } from "@/lib/seo";
+import { localizedPath, splitSlugPath } from "@/lib/seo";
 
-/** Internal (unprefixed) route per locale; the page folders follow these. */
-export const ASSESSMENT_SLUGS = {
-  flow: { fi: "/kartoitus", en: "/assessment" },
-  report: { fi: "/kartoitus/raportti", en: "/assessment/report" },
-  unsubscribe: { fi: "/kartoitus/lopeta", en: "/assessment/unsubscribe" },
+const PAGE_SLUG = {
+  flow: "assessment",
+  report: "assessmentReport",
+  unsubscribe: "assessmentUnsubscribe",
 } as const;
 
-export type AssessmentPage = keyof typeof ASSESSMENT_SLUGS;
+export type AssessmentPage = keyof typeof PAGE_SLUG;
 
 function loc(locale: string): "fi" | "en" {
   return locale === "en" ? "en" : "fi";
@@ -15,7 +14,7 @@ function loc(locale: string): "fi" | "en" {
 
 /** Public URL path for an assessment page ("/kartoitus", "/en/assessment"…). */
 export function assessmentHref(page: AssessmentPage, locale: string): string {
-  return localizedPath(loc(locale), ASSESSMENT_SLUGS[page][loc(locale)]);
+  return localizedPath(loc(locale), splitSlugPath(PAGE_SLUG[page], loc(locale)));
 }
 
 export function auditHref(locale: string): string {
@@ -23,7 +22,7 @@ export function auditHref(locale: string): string {
 }
 
 export function privacyHref(locale: string): string {
-  return loc(locale) === "fi" ? "/tietosuoja" : "/en/privacy";
+  return localizedPath(loc(locale), splitSlugPath("privacy", loc(locale)));
 }
 
 export function botHref(locale: string): string {

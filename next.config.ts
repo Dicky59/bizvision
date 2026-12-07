@@ -23,6 +23,23 @@ const nextConfig: NextConfig = {
     ASSESSMENT_MODE: assessment.mode,
     ASSESSMENT_API_BASE: assessment.apiBase,
   },
+  // Assessment and bot pages (A6 contract §4): never leak a referrer; the
+  // token-bearing report/unsubscribe pages are also noindex at header level
+  // (plus robots metadata). `:path*` also matches the bare prefix.
+  async headers() {
+    const noReferrer = { key: "Referrer-Policy", value: "no-referrer" };
+    const noindex = { key: "X-Robots-Tag", value: "noindex, nofollow" };
+    return [
+      { source: "/kartoitus/:path*", headers: [noReferrer] },
+      { source: "/en/assessment/:path*", headers: [noReferrer] },
+      { source: "/bot", headers: [noReferrer] },
+      { source: "/en/bot", headers: [noReferrer] },
+      { source: "/kartoitus/raportti", headers: [noindex] },
+      { source: "/kartoitus/lopeta", headers: [noindex] },
+      { source: "/en/assessment/report", headers: [noindex] },
+      { source: "/en/assessment/unsubscribe", headers: [noindex] },
+    ];
+  },
   async redirects() {
     return [
       // Legacy standalone audit page → locale routing (before generic /fi rules).
