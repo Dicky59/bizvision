@@ -9,9 +9,9 @@ import {
   Schibsted_Grotesk,
   Source_Serif_4,
 } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
 import { routing } from "@/i18n/routing";
 import { organizationSchema } from "@/lib/schema";
+import SiteAnalytics from "@/components/layout/SiteAnalytics";
 import "../globals.css";
 
 const schibsted = Schibsted_Grotesk({
@@ -109,7 +109,8 @@ export default async function LocaleLayout({ children, params }: Props) {
           {t("skipToContent")}
         </a>
         <NextIntlClientProvider messages={messages}>{children}</NextIntlClientProvider>
-        <Analytics />
+        {/* Fragment-free URLs: assessment tokens live in the fragment. */}
+        <SiteAnalytics />
         {/* AI assistant, served by bizvision-agents. No data-lang: it would pin the
             language, while without it the widget follows <html lang>. */}
         <Script
