@@ -38,7 +38,7 @@ export default function AssessmentSession({
   initialView: AssessmentView | null;
   onExpired: () => void;
   onForbidden: () => void;
-  /** "Start a new assessment" control for insufficient/failed results. */
+  /** "Start a new assessment" control, shown below every result. */
   restartAction: ReactNode;
   /** Started from stored state after a reload (no fresh submission). */
   resuming?: boolean;
@@ -90,6 +90,7 @@ export default function AssessmentSession({
           </p>
         )}
         <ReportView report={view.report} headingId={headingId} />
+        <div>{restartAction}</div>
       </div>
     );
   }
@@ -105,6 +106,7 @@ export default function AssessmentSession({
           onNotReady={() => setPhase({ kind: "polling", run: Date.now() })}
           onExpired={onExpired}
         />
+        <div>{restartAction}</div>
       </div>
     );
   }

@@ -97,6 +97,29 @@ describe("AssessmentFlow (§4.1)", () => {
     expect(screen.queryByText(/Lähetämme linkin/)).not.toBeInTheDocument();
   });
 
+  describe("'start a new assessment' after a ready result", () => {
+    it.each([
+      ["unlocked report", readyUnlocked, readyUnlocked.report.title],
+      ["locked preview", readyLocked, readyLocked.preview.title],
+    ])("%s: the button comes last, clears storage and shows the empty form", async (_, view, title) => {
+      resumeFromStorage();
+      statusSequence(view);
+      const user = userEvent.setup();
+      renderIntl(<AssessmentFlow />);
+      await screen.findByRole("heading", { name: title });
+
+      const restart = screen.getByRole("button", { name: "Tee uusi kartoitus" });
+      // Below everything else in the result (report next step / unlock form).
+      const buttons = screen.getAllByRole("button");
+      expect(buttons[buttons.length - 1]).toBe(restart);
+
+      await user.click(restart);
+      expect(readStored(FLOW_KEY)).toBeNull();
+      expect(screen.getByLabelText("Verkkosivusi osoite")).toHaveValue("");
+      expect(screen.queryByRole("heading", { name: title })).not.toBeInTheDocument();
+    });
+  });
+
   it("resume: a 404 clears the stored entry and shows the form", async () => {
     resumeFromStorage();
     server.use(http.get(`${API}/:id`, () => errorResponse("not_found")));

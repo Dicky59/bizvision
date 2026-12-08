@@ -158,6 +158,13 @@ test.describe("flow (§4.1)", () => {
     api.on("GET", /^\/[0-9a-f-]{36}$/, { status: 200, body: readyUnlocked });
     await page.reload();
     await expect(page.getByRole("heading", { name: readyUnlocked.report!.title })).toBeVisible();
+
+    // A second site in the same tab: start over from the report.
+    await page.getByRole("button", { name: "Tee uusi kartoitus" }).click();
+    await expect(page.getByLabel("Verkkosivusi osoite")).toHaveValue("");
+    expect(await page.evaluate(() => sessionStorage.getItem("bv:assessment:flow"))).toBeNull();
+    await page.reload();
+    await expect(page.getByLabel("Verkkosivusi osoite")).toBeVisible();
     expectTokenOnlyInHeaders(api, created.token);
   });
 
