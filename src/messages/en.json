@@ -9,7 +9,7 @@
     "cta": "Discuss your project",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
-    "audit": "Free audit",
+    "audit": "AI audit",
     "services": "Services",
     "menu": "Menu"
   },
@@ -692,15 +692,15 @@
   "AiAudit": {
     "meta": {
       "title": "Free AI audit | BizVision",
-      "description": "A free 20–30 minute audit that finds where your business loses time to work AI could handle — and what fixing it would take."
+      "description": "A free 20–30 minute AI audit that finds where your business loses time to work AI could handle — and what fixing it would take."
     },
     "nav": {
-      "cta": "Book your free audit"
+      "cta": "Book your free AI audit"
     },
     "hero": {
       "heading": "Your team is losing hours a week to work AI could handle.",
       "intro": "We spend 20–30 minutes finding exactly where — email, leads, scheduling — then show you what to fix and what it's worth.",
-      "ctaLabel": "Book your free audit",
+      "ctaLabel": "Book your free AI audit",
       "note": "20–30 minutes. No pitch, no obligation."
     },
     "painPoints": {
@@ -767,7 +767,7 @@
       "text": "I've spent years building software professionally — the same tools I'll use on your business are ones I use every day. I'm based in Helsinki, and happy to meet in person or over a video call — whatever's easiest for you. — Pekka Laine, BizVision"
     },
     "request": {
-      "heading": "Book your free audit",
+      "heading": "Book your free AI audit",
       "intro": "Takes 20–30 minutes. You'll get a short written plan afterward, no matter what you decide.",
       "bookCta": "Book a time",
       "formHeading": "Or send us a message",
@@ -780,7 +780,7 @@
         "companyPlaceholder": "Company name",
         "painLabel": "What's eating the most time right now? (optional)",
         "painPlaceholder": "e.g. we're always behind on email",
-        "submit": "Book your free audit",
+        "submit": "Book your free AI audit",
         "submitting": "Sending…",
         "privacyNote": "Your answers are used only to prepare the audit and related contact. Read more in our <link>privacy notice</link>.",
         "requiredError": "This field is required.",
@@ -788,7 +788,7 @@
         "rateLimitError": "Too many requests sent. Please try again later or email info@bizvision.fi directly.",
         "genericError": "Something went wrong. Please try again or email info@bizvision.fi directly.",
         "successHeading": "Request sent",
-        "successBody": "Thanks — we'll be in touch to schedule your free audit."
+        "successBody": "Thanks — we'll be in touch to schedule your free AI audit."
       }
     },
     "faq": {
@@ -800,7 +800,7 @@
         },
         {
           "question": "What does it cost?",
-          "answer": "The audit is free. If we find something worth fixing, you'll get a clear price before anything is built — nothing is scoped without your sign-off."
+          "answer": "The AI audit is free. If we find something worth fixing, you'll get a clear price before anything is built — nothing is scoped without your sign-off."
         },
         {
           "question": "Is my data safe?",
@@ -814,10 +814,10 @@
     }
   },
   "AuditCta": {
-    "eyebrow": "// free audit",
+    "eyebrow": "// free AI audit",
     "heading": "Where does your team lose time?",
-    "body": "A free 20–30 minute audit. You get a short written plan either way.",
-    "cta": "Book your free audit"
+    "body": "A free 20–30 minute AI audit. You get a short written plan either way.",
+    "cta": "Book your free AI audit"
   },
   "Layout": {
     "skipToContent": "Skip to main content"

@@ -9,7 +9,7 @@
     "cta": "Ota yhteyttä",
     "openMenu": "Avaa valikko",
     "closeMenu": "Sulje valikko",
-    "audit": "Ilmainen auditointi",
+    "audit": "Tekoälyauditointi",
     "services": "Palvelut",
     "menu": "Valikko"
   },
@@ -690,16 +690,16 @@
   },
   "AiAudit": {
     "meta": {
-      "title": "Ilmainen tekoälyauditointi | BizVision",
-      "description": "Ilmainen 20–30 minuutin auditointi, joka selvittää mihin yrityksesi hukkaa aikaa työhön, jonka tekoäly voisi hoitaa — ja mitä sen korjaaminen vaatisi."
+      "title": "Maksuton tekoälyauditointi | BizVision",
+      "description": "Maksuton 20–30 minuutin tekoälyauditointi, joka selvittää mihin yrityksesi hukkaa aikaa työhön, jonka tekoäly voisi hoitaa — ja mitä sen korjaaminen vaatisi."
     },
     "nav": {
-      "cta": "Varaa ilmainen auditointi"
+      "cta": "Varaa maksuton tekoälyauditointi"
     },
     "hero": {
       "heading": "Tiimisi käyttää joka viikko tunteja työhön, jonka tekoäly voisi hoitaa.",
       "intro": "Käytämme 20–30 minuuttia prosessienne läpikäyntiin. Kerromme tarkalleen, missä kohdassa hukkaat aikaa ja miten se korjataan automaatiolla.",
-      "ctaLabel": "Varaa ilmainen auditointi",
+      "ctaLabel": "Varaa maksuton tekoälyauditointi",
       "note": "20–30 minuuttia. Ei myyntipuheita, ei sitoumuksia."
     },
     "painPoints": {
@@ -767,7 +767,7 @@
       "text": "Olen rakentanut ohjelmistoja ammattimaisesti jo vuosia — samat työkalut, joita käytän yrityksesi kanssa, ovat niitä, joita käytän joka päivä. Asun Helsingissä, ja tapaan mielelläni kasvotusten tai videopuhelun välityksellä — sen mukaan, mikä sinulle sopii parhaiten. — Pekka Laine, BizVision"
     },
     "request": {
-      "heading": "Varaa ilmainen auditointi",
+      "heading": "Varaa maksuton tekoälyauditointi",
       "intro": "Kestää 20–30 minuuttia. Saat lyhyen kirjallisen suunnitelman jälkikäteen, päätit sitten mitä tahansa.",
       "bookCta": "Varaa aika",
       "formHeading": "Tai lähetä meille viesti",
@@ -780,7 +780,7 @@
         "companyPlaceholder": "Yrityksen nimi",
         "painLabel": "Mikä vie eniten aikaa juuri nyt? (valinnainen)",
         "painPlaceholder": "esim. olemme aina jäljessä sähköposteissa",
-        "submit": "Varaa ilmainen auditointi",
+        "submit": "Varaa maksuton tekoälyauditointi",
         "submitting": "Lähetetään…",
         "privacyNote": "Vastauksiasi käytetään vain auditoinnin valmisteluun ja siihen liittyvään yhteydenpitoon. Lue lisää <link>tietosuojaselosteesta</link>.",
         "requiredError": "Tämä kenttä on pakollinen.",
@@ -788,7 +788,7 @@
         "rateLimitError": "Liikaa lähetyksiä. Yritä hetken kuluttua uudelleen tai lähetä sähköpostia suoraan osoitteeseen info@bizvision.fi.",
         "genericError": "Jotain meni pieleen. Yritä uudelleen tai lähetä sähköpostia suoraan osoitteeseen info@bizvision.fi.",
         "successHeading": "Pyyntö lähetetty",
-        "successBody": "Kiitos — olemme yhteydessä ja sovimme ilmaisen auditoinnin ajankohdan."
+        "successBody": "Kiitos — olemme yhteydessä ja sovimme maksuttoman tekoälyauditoinnin ajankohdan."
       }
     },
     "faq": {
@@ -800,7 +800,7 @@
         },
         {
           "question": "Mitä tämä maksaa?",
-          "answer": "Auditointi on ilmainen. Jos löydämme jotain korjattavaa, saat selkeän hinnan ennen kuin mitään rakennetaan — mitään ei toteuteta ilman hyväksyntääsi."
+          "answer": "Tekoälyauditointi on maksuton. Jos löydämme jotain korjattavaa, saat selkeän hinnan ennen kuin mitään rakennetaan — mitään ei toteuteta ilman hyväksyntääsi."
         },
         {
           "question": "Onko tietoni turvassa?",
@@ -814,10 +814,10 @@
     }
   },
   "AuditCta": {
-    "eyebrow": "// ilmainen auditointi",
+    "eyebrow": "// maksuton tekoälyauditointi",
     "heading": "Missä tiimisi hukkaa aikaa?",
-    "body": "20–30 minuutin ilmainen auditointi. Saat lyhyen kirjallisen suunnitelman, vaikka et jatkaisi kanssamme.",
-    "cta": "Varaa ilmainen auditointi"
+    "body": "20–30 minuutin maksuton tekoälyauditointi. Saat lyhyen kirjallisen suunnitelman, vaikka et jatkaisi kanssamme.",
+    "cta": "Varaa maksuton tekoälyauditointi"
   },
   "Layout": {
     "skipToContent": "Siirry pääsisältöön"
