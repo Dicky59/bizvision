@@ -12,7 +12,7 @@ export default async function HeroSection() {
         </p>
         <h1
           className="font-display font-bold text-hero-text leading-[1.06] max-w-4xl mb-7"
-          style={{ fontSize: "clamp(2.5rem, 5.5vw, 4rem)" }}
+          style={{ fontSize: "clamp(min(2.5rem, 8.4vw), 5.5vw, 4rem)" }}
         >
           {t("headline")}
         </h1>

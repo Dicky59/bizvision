@@ -14,7 +14,7 @@ export default async function ServicesSection() {
         </p>
         <h2
           className="font-display font-bold text-ink leading-tight max-w-3xl mb-4"
-          style={{ fontSize: "clamp(1.75rem, 3.5vw, 2.5rem)" }}
+          style={{ fontSize: "clamp(min(1.75rem, 7.5vw), 3.5vw, 2.5rem)" }}
         >
           {t("heading")}
         </h2>

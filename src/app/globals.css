@@ -66,6 +66,18 @@
     color: var(--color-ink);
   }
 
+  /* Long Finnish compounds must not widen the page on phones. Hyphenation
+     follows <html lang>; break-word is the fallback where the browser has no
+     dictionary. Phones only, so desktop headings never hyphenate. */
+  @media (width < 40rem) {
+    h1,
+    h2,
+    h3 {
+      hyphens: auto;
+      overflow-wrap: break-word;
+    }
+  }
+
   :focus-visible {
     outline: 2px solid var(--color-ochre-deep);
     outline-offset: 3px;
