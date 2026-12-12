@@ -207,6 +207,7 @@ test.describe("headers, routes, sitemap", () => {
     ["/bot", 200, false],
     ["/en/bot", 200, false],
   ];
+  // Report and unsubscribe pages stay noindex after launch; flow and bot pages are indexable.
   for (const [path, status, noindexHeader] of cases) {
     test(`${path}: ${status}, no-referrer${noindexHeader ? ", noindex" : ""}`, async ({ request }) => {
       const res = await request.get(path);
@@ -215,8 +216,8 @@ test.describe("headers, routes, sitemap", () => {
       if (noindexHeader) expect(res.headers()["x-robots-tag"]).toContain("noindex");
       const html = await res.text();
       expect(html).toContain("https://agents.bizvision.fi/widget.v1.js");
-      if (path.includes("bot")) expect(html).not.toContain('name="robots"');
-      else expect(html).toMatch(/<meta name="robots" content="noindex/);
+      if (noindexHeader) expect(html).toMatch(/<meta name="robots" content="noindex/);
+      else expect(html).not.toMatch(/<meta name="robots" content="noindex/);
     });
   }
 
@@ -236,10 +237,13 @@ test.describe("headers, routes, sitemap", () => {
     }
   });
 
-  test("the sitemap lists none of the new pages while the switch is off", async ({ request }) => {
+  test("the sitemap lists the four new pages, never report or unsubscribe", async ({ request }) => {
     const xml = await (await request.get("/sitemap.xml")).text();
     expect(xml).toContain("https://www.bizvision.fi/ai-audit");
-    expect(xml).not.toMatch(/kartoitus|assessment|\/bot/);
+    for (const u of ["/kartoitus", "/en/assessment", "/bot", "/en/bot"]) {
+      expect(xml).toContain(`<loc>https://www.bizvision.fi${u}</loc>`);
+    }
+    expect(xml).not.toMatch(/raportti|lopeta|\/report|unsubscribe/);
   });
 
   test("the bot page is the approved Finnish text", async ({ page }) => {
