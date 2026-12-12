@@ -8,7 +8,7 @@ import MockModeBanner from "./MockModeBanner";
 
 export async function flowMetadata(locale: string): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "Assessment.meta.flow" });
-  // noindex until launch: before then every submit answers "not available".
+  // Indexable once launched; noindex before then (every submit answered "not available").
   return splitSlugMeta("assessment", locale, {
     title: t("title"),
     description: t("description"),

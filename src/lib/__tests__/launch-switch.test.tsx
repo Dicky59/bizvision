@@ -14,23 +14,34 @@ const { default: AssessmentCtaBand } = await import("@/components/assessment/Ass
 const NEW = /\/kartoitus|\/assessment|\/bot/;
 const NEVER = /raportti|lopeta|\/report|unsubscribe/;
 
-describe("launch switch (OFF until launch step 5)", () => {
-  it("is off", () => {
-    expect(ASSESSMENT_LAUNCHED).toBe(false);
+describe("launch switch (ON)", () => {
+  it("is on", () => {
+    expect(ASSESSMENT_LAUNCHED).toBe(true);
   });
 
-  it("the live sitemap has no assessment or bot URLs", () => {
+  it("the live sitemap has exactly the four new URLs, never report or unsubscribe", () => {
     const urls = sitemap().map((e) => e.url);
-    expect(urls.length).toBeGreaterThan(0);
-    expect(urls.filter((u) => NEW.test(u))).toEqual([]);
+    expect(urls.filter((u) => NEW.test(u)).sort()).toEqual([
+      "https://www.bizvision.fi/bot",
+      "https://www.bizvision.fi/en/assessment",
+      "https://www.bizvision.fi/en/bot",
+      "https://www.bizvision.fi/kartoitus",
+    ]);
+    expect(urls.filter((u) => NEVER.test(u))).toEqual([]);
   });
 
-  it("the CTA bands render nothing", async () => {
-    expect(await AssessmentCtaBand({ variant: "home" })).toBeNull();
-    expect(await AssessmentCtaBand({ variant: "audit" })).toBeNull();
+  it("the CTA bands render", async () => {
+    expect(await AssessmentCtaBand({ variant: "home" })).not.toBeNull();
+    expect(await AssessmentCtaBand({ variant: "audit" })).not.toBeNull();
   });
 
-  describe("when switched on", () => {
+  describe("buildSitemap(false)", () => {
+    it("omits the new pages", () => {
+      expect(buildSitemap(false).filter((e) => NEW.test(e.url))).toEqual([]);
+    });
+  });
+
+  describe("buildSitemap(true)", () => {
     it("adds the flow and bot pages in both locales, with hreflang pairs", () => {
       const entries = buildSitemap(true);
       const urls = entries.map((e) => e.url);
